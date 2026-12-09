@@ -39,4 +39,4 @@ Ideas to keep on file:
 
 - X blocks the emoji infinity ♾️ in the bio, so the bio uses the plain math symbol ∞.
 - The bio uses one symbol (∞) only. No ❤️‍🔥.
-- Link field: https://georgedreemer.com
+- X website/link field: https://eta444.com (George's X website is eta444.com; georgedreemer.com stays on GitHub)
