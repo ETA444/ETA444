@@ -5,13 +5,14 @@ Status: not yet applied. Last updated: 2026-12-09.
 ## Checklist (~40 min, in order)
 
 1. Intro: paste the headline, set the location field to your real location (recruiters filter on it), add a black 1584×396 banner with "excellence through action."
-2. About: replace with the text below.
+2. About: replace with the text below (it ends with site pointers).
 3. Experience: add DataSafari and CryptoPandemic; update thoughtbubble, SSMM and DREEMCORP.
 4. Education: Groningen becomes MSc Marketing Analytics & Data Science, grade 8 / 10; refresh Hampshire.
-5. Projects: add DataSafari, the MSc thesis, the site and dreemdev; remove "Various Projects".
+5. Projects: add DataSafari, the MSc thesis, the site and dreemdev; remove "Various Projects". Put the matching georgedreemer.com/work/... link in each project's URL field.
 6. Skills: add the 15 below and pin the first 5.
-7. Featured: the site, DataSafari and the graduation post.
-8. Certifications and Open to Work: DataCamp Professional and Associate Data Scientist, Google Analytics for Beginners; Open to Work for recruiters only, DS/ML/AI/DE roles, locations: UAE + remote.
+7. Featured: add the link cards from "Site deep links" below, plus the graduation post.
+8. Contact info: set the website entries from "Site deep links" below.
+9. Certifications and Open to Work: DataCamp Professional and Associate Data Scientist, Google Analytics for Beginners; Open to Work for recruiters only, DS/ML/AI/DE roles, locations: UAE + remote.
 
 ## Headline
 
@@ -37,19 +38,9 @@ Languages: English C2, Bulgarian C2, Dutch C1.
 
 Location: keep it out of the About text. The LinkedIn location field holds your real location, and Open to Work (recruiters only) lists UAE + remote.
 
-georgedreemer.com
+More at georgedreemer.com: work (georgedreemer.com/#work), stack (georgedreemer.com/#stack), certifications (georgedreemer.com/#certifications), awards (georgedreemer.com/#awards).
 
-## Skills
-
-TODO (see note above).
-
-## Experience (5 entries)
-
-TODO (see note above).
-
-## Checklist (8 steps)
-
-TODO (see note above).
+About-section note: the Location paragraph above is a note to yourself. Do not paste it. The About text ends at the "More at georgedreemer.com" line, which adds about 175 characters (the limit is 2,600).
 
 
 ## Skills (pin the first five)
@@ -74,6 +65,7 @@ Open-source Python library that simplifies complex data science tasks, compressi
 
 In numbers: 11 functions shipped · 10 libraries unified · 666 commits pushed · 250+ pytest tests · 136 issues closed
 Docs: datasafari.dev/docs · Code: github.com/ETA444/datasafari
+More: georgedreemer.com/work/datasafari · georgedreemer.com/#stack
 
 ### CryptoPandemic · Founder & Creative Director (new)
 
@@ -86,6 +78,8 @@ Web3 brand studio combining cold on-chain analytics with warm creative storytell
 • Drove 250K+ cross-platform impressions and 5K+ daily mentions
 • Built AI-generative content pipelines and brand tools using Google AI Studio
 
+More: georgedreemer.com/work/cryptopandemic
+
 ### thoughtbubble · Co-Founder & Full-Stack Developer (update)
 
 Knowledge-first social network, built from scratch by two self-taught developers. Built to alpha in under a year, hand-coding every layer without a framework, CMS or boilerplate.
@@ -95,6 +89,8 @@ Knowledge-first social network, built from scratch by two self-taught developers
 • Built custom user authentication from scratch
 • Collected and analyzed user data to improve engagement and retention
 • Grew to 900+ registered users with zero ad spend
+
+More: georgedreemer.com/work/thoughtbubble
 
 ### SkipSchoolMakeMoney · Founder, Designer & Operator (update; currently listed as "SSMM")
 
@@ -107,6 +103,8 @@ Underground streetwear built into an international e-commerce business: 20+ coll
 • Built 3 complete redesigns of the Shopify storefront end-to-end
 • Won the VVM Startup Accelerator Award and the Grinspoon Recognition Award for Entrepreneurial Spirit
 
+More: georgedreemer.com/work/skipschoolmakemoney · awards at georgedreemer.com/#awards
+
 ### DREEMCORP · Founder & Creative Director (update; currently says "Co-Founder")
 
 Creative studio specialised in photo and video editing, graphic design, personal branding and social media strategy. 12+ clients and brands, 100+ creative and marketing assignments, 1M+ views.
@@ -115,3 +113,44 @@ Creative studio specialised in photo and video editing, graphic design, personal
 • Designed full personal-branding packages and logos in Adobe Illustrator
 • Delivered content for 12+ clients & brands, including Najib Amhali, Amira Tahri, Alistair Overeem & Frenna
 • Helped launch and shape the early content strategy of multiple client YouTube channels
+
+More: georgedreemer.com/work/dreemcorp
+
+## Site deep links (georgedreemer.com)
+
+Verified anchors on the live site: #stack, #education, #certifications, #awards, #organizations, #work. Venture pages: /work/datasafari, /work/cryptopandemic, /work/skipschoolmakemoney, /work/dreemcorp, /work/thoughtbubble. Degree pages: /education/masters, /education/bachelors.
+
+### Featured (Profile → Add profile section → Featured → Add a link)
+
+Order matters: LinkedIn shows the first three or so without scrolling. Pick the title and description below when LinkedIn lets you edit them; otherwise it reads the page's own preview tags.
+
+| # | Title | URL | Description |
+| :-: | :-- | :-- | :-- |
+| 1 | georgedreemer.com: portfolio | https://georgedreemer.com | Data science, development and web3 work in one place: ventures, stack, degrees, certifications and awards. |
+| 2 | Work: five ventures, one builder | https://georgedreemer.com/#work | DataSafari, CryptoPandemic, SkipSchoolMakeMoney, DREEMCORP and thoughtbubble, each with a full case study. |
+| 3 | DataSafari: complex data science, one function call | https://georgedreemer.com/work/datasafari | Open-source Python library on PyPI. Exploration, preparation, statistical testing and ML in a one-line API. |
+| 4 | Tech stack | https://georgedreemer.com/#stack | Python, R, SQL, the Python data stack, dev toolchain, web3 and creative tools, grouped. |
+| 5 | Certifications | https://georgedreemer.com/#certifications | DataCamp Professional and Associate Data Scientist, Google Analytics, TOEFL iBT, Cambridge C1 Advanced, CITI Program. |
+| 6 | Awards and recognition | https://georgedreemer.com/#awards | VVM Startup Accelerator Award, Grinspoon Entrepreneurial Spirit award, National Essay Award, RYLA. |
+| 7 | MSc Marketing Analytics & Data Science | https://georgedreemer.com/education/masters | University of Groningen, GPA 8 / 10, thesis on willingness to share health data. |
+| 8 | Graduation post | (the existing post) | Keep the post you already planned. |
+
+Notes:
+- Cards for #anchor links share the homepage's preview image. The /work/... and /education/... pages have their own, so they look different in the Featured carousel.
+- If a card shows a stale title or image, run the URL through https://www.linkedin.com/post-inspector/ to refresh LinkedIn's cache.
+
+### Contact info (Profile → Contact info → edit)
+
+| Field | Value |
+| :-- | :-- |
+| Website 1 (type: Portfolio) | https://georgedreemer.com |
+| Website 2 (type: Other, label "DataSafari docs") | https://datasafari.dev/docs |
+| Website 3 (type: Other, label "GitHub") | https://github.com/ETA444 |
+| Custom profile URL | linkedin.com/in/georgedreemer |
+
+### Other places for a link
+
+- Experience: each entry above ends with a "More: georgedreemer.com/..." line. Also paste that URL into the entry's media Link, so it shows as a card.
+- Projects: set the URL field to the venture page (/work/...). The MSc thesis project can point to /education/masters.
+- Education: add "More: georgedreemer.com/education/masters" and "georgedreemer.com/education/bachelors" to the description of each entry.
+- Certifications: keep each credential's own URL. The About and Featured sections already cover georgedreemer.com/#certifications.
