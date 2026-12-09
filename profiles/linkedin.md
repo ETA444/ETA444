@@ -4,14 +4,14 @@ Status: not yet applied. Last updated: 2026-12-09.
 
 ## Checklist (~40 min, in order)
 
-1. Intro: paste the headline, set location (real country or city; recruiters filter on it), add a black 1584×396 banner with "excellence through action."
+1. Intro: paste the headline, set the location field to your real location (recruiters filter on it), add a black 1584×396 banner with "excellence through action."
 2. About: replace with the text below.
 3. Experience: add DataSafari and CryptoPandemic; update thoughtbubble, SSMM and DREEMCORP.
 4. Education: Groningen becomes MSc Marketing Analytics & Data Science, grade 8 / 10; refresh Hampshire.
 5. Projects: add DataSafari, the MSc thesis, the site and dreemdev; remove "Various Projects".
 6. Skills: add the 15 below and pin the first 5.
 7. Featured: the site, DataSafari and the graduation post.
-8. Certifications and Open to Work: DataCamp Professional and Associate Data Scientist, Google Analytics for Beginners; Open to Work for recruiters only, DS/ML/AI/DE roles.
+8. Certifications and Open to Work: DataCamp Professional and Associate Data Scientist, Google Analytics for Beginners; Open to Work for recruiters only, DS/ML/AI/DE roles, locations: UAE + remote.
 
 ## Headline
 
@@ -35,7 +35,7 @@ Core stack: Python, R, SQL, pandas, NumPy, SciPy, scikit-learn, statsmodels, PyT
 
 Languages: English C2, Bulgarian C2, Dutch C1.
 
-TODO: closing "open to roles" line and location line. Decide wording privately before publishing.
+Location: keep it out of the About text. The LinkedIn location field holds your real location, and Open to Work (recruiters only) lists UAE + remote.
 
 georgedreemer.com
 
