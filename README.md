@@ -51,8 +51,8 @@
 
 | | Degree | University | Grade |
 | :-: | :-- | :-- | :-: |
-| <img src="profiles/logos/groningen.png" height="28" alt="University of Groningen"> | **[MSc Marketing Analytics & Data Science](https://georgedreemer.com/education/masters)** | University of Groningen | ![GPA 8 / 10](https://img.shields.io/badge/GPA-8%20%2F%2010-000000?style=flat-square&labelColor=000000) |
-| <img src="profiles/logos/hampshire.svg" height="28" alt="Hampshire College"> | **[BA Marketing & Business](https://georgedreemer.com/education/bachelors)** | Hampshire College | ![GPA 3.81 / 4.0](https://img.shields.io/badge/GPA-3.81%20%2F%204.0-000000?style=flat-square&labelColor=000000) |
+| <img src="profiles/logos/tile-groningen.png" width="28" height="28" alt="University of Groningen"> | **[MSc Marketing Analytics & Data Science](https://georgedreemer.com/education/masters)** | University of Groningen | ![GPA 8 / 10](https://img.shields.io/badge/GPA-8%20%2F%2010-000000?style=flat-square&labelColor=000000) |
+| <img src="profiles/logos/tile-hampshire.png" width="28" height="28" alt="Hampshire College"> | **[BA Marketing & Business](https://georgedreemer.com/education/bachelors)** | Hampshire College | ![GPA 3.81 / 4.0](https://img.shields.io/badge/GPA-3.81%20%2F%204.0-000000?style=flat-square&labelColor=000000) |
 
 ---
 
@@ -60,12 +60,12 @@
 
 | | Certification | Issuer |
 | :-: | :-- | :-- |
-| <img src="https://cdn.simpleicons.org/datacamp/03ef62" height="22" alt="DataCamp"> | **Professional Data Scientist** | DataCamp |
-| <img src="https://cdn.simpleicons.org/datacamp/03ef62" height="22" alt="DataCamp"> | **Associate Data Scientist** | DataCamp |
-| <img src="https://cdn.simpleicons.org/googleanalytics/e37400" height="22" alt="Google Analytics"> | **Google Analytics for Beginners** | Google Skillshop |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="profiles/logos/toefl-dark.svg"><img src="https://georgedreemer.com/public_img/general/misclogos/toefl.svg" height="22" alt="TOEFL"></picture> | **TOEFL iBT · 106 / 120** | Educational Testing Service |
-| <img src="https://georgedreemer.com/public_img/general/misclogos/cambridgeassesmentenglish.svg" height="22" alt="Cambridge"> | **C1 Advanced (CAE)** | Cambridge Assessment English |
-| <img src="https://georgedreemer.com/public_img/general/misclogos/citiprogram.svg" height="22" alt="CITI Program"> | **8 research-ethics modules** | CITI Program |
+| <img src="profiles/logos/tile-datacamp.png" width="24" height="24" alt="DataCamp"> | **Professional Data Scientist** | DataCamp |
+| <img src="profiles/logos/tile-datacamp.png" width="24" height="24" alt="DataCamp"> | **Associate Data Scientist** | DataCamp |
+| <img src="profiles/logos/tile-googleanalytics.png" width="24" height="24" alt="Google Analytics"> | **Google Analytics for Beginners** | Google Skillshop |
+| <img src="profiles/logos/tile-toefl.png" width="24" height="24" alt="TOEFL"> | **TOEFL iBT · 106 / 120** | Educational Testing Service |
+| <img src="profiles/logos/tile-cambridge.png" width="24" height="24" alt="Cambridge"> | **C1 Advanced (CAE)** | Cambridge Assessment English |
+| <img src="profiles/logos/tile-citi.png" width="24" height="24" alt="CITI Program"> | **8 research-ethics modules** | CITI Program |
 
 ---
 
@@ -73,10 +73,10 @@
 
 | | Award | Awarded by |
 | :-: | :-- | :-- |
-| <img src="https://georgedreemer.com/public_img/general/misclogos/valleyventurementors.svg" height="22" alt="Valley Venture Mentors"> | **VVM Startup Accelerator Award** | Valley Venture Mentors |
-| <img src="https://georgedreemer.com/public_img/general/misclogos/haroldgrinspoonfoundation.svg" height="22" alt="Grinspoon"> | **Recognition Award of Entrepreneurial Spirit** | Grinspoon Entrepreneurship Initiative |
-| <img src="https://georgedreemer.com/public_img/general/misclogos/yisrael.svg" height="22" alt="Israeli-Bulgarian Institute"> | **National Essay Award** | Israeli-Bulgarian Institute |
-| <img src="https://georgedreemer.com/public_img/general/misclogos/ryla.svg" height="22" alt="RYLA"> | **RYLA Award &amp; Debate Winner** | Rotary International |
+| <img src="profiles/logos/tile-vvm.png" width="24" height="24" alt="Valley Venture Mentors"> | **VVM Startup Accelerator Award** | Valley Venture Mentors |
+| <img src="profiles/logos/tile-grinspoon.png" width="24" height="24" alt="Grinspoon"> | **Recognition Award of Entrepreneurial Spirit** | Grinspoon Entrepreneurship Initiative |
+| <img src="profiles/logos/tile-yisrael.png" width="24" height="24" alt="Israeli-Bulgarian Institute"> | **National Essay Award** | Israeli-Bulgarian Institute |
+| <img src="profiles/logos/tile-ryla.png" width="24" height="24" alt="RYLA"> | **RYLA Award &amp; Debate Winner** | Rotary International |
 
 ---
 
@@ -84,11 +84,11 @@
 
 | | Organization | Role |
 | :-: | :-- | :-- |
-| <img src="https://georgedreemer.com/public_img/general/misclogos/rotary.svg" height="22" alt="Rotary"> | **Rotaract “Plovdiv-Puldin”** | Member |
-| <img src="https://georgedreemer.com/public_img/general/misclogos/seedfundforinnovation.svg" height="22" alt="Seed Fund for Innovation"> | **Seed Fund for Innovation** | Committee member |
-| <img src="https://georgedreemer.com/public_img/general/misclogos/umassentrepreneurshipclub.svg" height="22" alt="UMass Entrepreneurship Club"> | **UMass Entrepreneurship Club** | Member |
-| <img src="https://georgedreemer.com/public_img/general/misclogos/berthiaume.svg" height="22" alt="Berthiaume"> | **Berthiaume Student Innovators** | Member |
-| <img src="https://georgedreemer.com/public_img/general/misclogos/givingback.svg" height="22" alt="Giving Back"> | **Giving Back** | Mentee |
+| <img src="profiles/logos/tile-rotary.png" width="24" height="24" alt="Rotary"> | **Rotaract “Plovdiv-Puldin”** | Member |
+| <img src="profiles/logos/tile-seedfund.png" width="24" height="24" alt="Seed Fund for Innovation"> | **Seed Fund for Innovation** | Committee member |
+| <img src="profiles/logos/tile-umass.png" width="24" height="24" alt="UMass Entrepreneurship Club"> | **UMass Entrepreneurship Club** | Member |
+| <img src="profiles/logos/tile-berthiaume.png" width="24" height="24" alt="Berthiaume"> | **Berthiaume Student Innovators** | Member |
+| <img src="profiles/logos/tile-givingback.png" width="24" height="24" alt="Giving Back"> | **Giving Back** | Mentee |
 
 ---
 
@@ -96,11 +96,11 @@
 
 | | Venture | Domain | What it is | Links |
 | :-: | :-- | :-- | :-- | :-- |
-| <img src="https://georgedreemer.com/public_img/general/logos/identitylogos/datasafari.svg" height="24" alt="DataSafari">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | **[DataSafari](https://georgedreemer.com/work/datasafari)** | Data Science | Complex data science, one function call. An open-source Python library that brings exploration, data preparation, statistical testing, and machine-learning workflows into a consistent, one-line API. | [docs](https://datasafari.dev/docs) · [PyPI](https://pypi.org/project/datasafari/) |
-| <img src="https://georgedreemer.com/public_img/general/logos/identitylogos/cryptopandemic.png" height="24" alt="CryptoPandemic">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | **[CryptoPandemic](https://georgedreemer.com/work/cryptopandemic)** | Web3 Analytics | Cold on-chain analytics. Warm creative storytelling. A Web3 brand engine combining holder research, AI-powered production, and community-native campaigns to turn audience insight into cultural relevance. | [cryptopandemic.com](https://cryptopandemic.com) |
-| <img src="profiles/logos/skipschoolmakemoney.png" height="24" alt="SkipSchoolMakeMoney">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | **[SkipSchoolMakeMoney](https://georgedreemer.com/work/skipschoolmakemoney)** | E-commerce | Underground streetwear built into an international e-commerce business: 20+ collections, 12,000+ followers, and 1000s of customers across three continents. | [webstore](https://www.skipschoolmakemoney.com) |
-| <img src="https://georgedreemer.com/public_img/general/logos/identitylogos/dreemcorp.png" height="24" alt="DREEMCORP">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | **[DREEMCORP](https://georgedreemer.com/work/dreemcorp)** | Content Marketing | A creative studio turning raw footage and brand ideas into platform-native content—delivering 100+ assignments for artists, athletes, and consumer brands, with 1M+ views. | [dreemcorp.com](https://www.dreemcorp.com) |
-| <img src="https://georgedreemer.com/public_img/general/logos/identitylogos/thoughtbubble.svg" height="24" alt="thoughtbubble">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | **[thoughtbubble](https://georgedreemer.com/work/thoughtbubble)** | Full-Stack Development | A knowledge-first social network, built from scratch: UI/UX, back end, and database. After multiple pivots and betas, it evolved to 900 registered users across the US and Europe. | |
+| <img src="profiles/logos/tile-datasafari.png" width="24" height="24" alt="DataSafari">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | **[DataSafari](https://georgedreemer.com/work/datasafari)** | Data Science | Complex data science, one function call. An open-source Python library that brings exploration, data preparation, statistical testing, and machine-learning workflows into a consistent, one-line API. | [docs](https://datasafari.dev/docs) · [PyPI](https://pypi.org/project/datasafari/) |
+| <img src="profiles/logos/tile-cryptopandemic.png" width="24" height="24" alt="CryptoPandemic">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | **[CryptoPandemic](https://georgedreemer.com/work/cryptopandemic)** | Web3 Analytics | Cold on-chain analytics. Warm creative storytelling. A Web3 brand engine combining holder research, AI-powered production, and community-native campaigns to turn audience insight into cultural relevance. | [cryptopandemic.com](https://cryptopandemic.com) |
+| <img src="profiles/logos/tile-skipschoolmakemoney.png" width="24" height="24" alt="SkipSchoolMakeMoney">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | **[SkipSchoolMakeMoney](https://georgedreemer.com/work/skipschoolmakemoney)** | E-commerce | Underground streetwear built into an international e-commerce business: 20+ collections, 12,000+ followers, and 1000s of customers across three continents. | [webstore](https://www.skipschoolmakemoney.com) |
+| <img src="profiles/logos/tile-dreemcorp.png" width="24" height="24" alt="DREEMCORP">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | **[DREEMCORP](https://georgedreemer.com/work/dreemcorp)** | Content Marketing | A creative studio turning raw footage and brand ideas into platform-native content—delivering 100+ assignments for artists, athletes, and consumer brands, with 1M+ views. | [dreemcorp.com](https://www.dreemcorp.com) |
+| <img src="profiles/logos/tile-thoughtbubble.png" width="24" height="24" alt="thoughtbubble">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | **[thoughtbubble](https://georgedreemer.com/work/thoughtbubble)** | Full-Stack Development | A knowledge-first social network, built from scratch: UI/UX, back end, and database. After multiple pivots and betas, it evolved to 900 registered users across the US and Europe. | |
 
 ---
 
