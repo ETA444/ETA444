@@ -17,40 +17,25 @@
 
 ---
 
-## 🧰 Stack
+## 🧰 Stack <a href="https://georgedreemer.com/#stack"><sup>more&nbsp;→</sup></a>
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=py,r,php,js,html,css,bash,ruby,postgres,mysql,sqlite,pytorch,sklearn,git,github,githubactions,vscode,ai&perline=9" alt="Python, R, PHP, JavaScript, HTML, CSS, Bash, Ruby, PostgreSQL, MySQL, SQLite, PyTorch, scikit-learn, Git, GitHub, GitHub Actions, VS Code, Illustrator"/>
-<br/>
-<img src="https://skillicons.dev/icons?i=ps,pr,ae,au,wordpress,cloudflare,azure,discord&perline=8" alt="Photoshop, Premiere Pro, After Effects, Audition, WordPress, Cloudflare, Azure, Discord"/>
-<br/>
-<img src="https://img.shields.io/badge/pandas-data-150458?style=flat-square&logo=pandas&logoColor=white&labelColor=000000" alt="pandas"/> <img src="https://img.shields.io/badge/NumPy-data-013243?style=flat-square&logo=numpy&logoColor=white&labelColor=000000" alt="NumPy"/> <img src="https://img.shields.io/badge/SciPy-data-8CAAE6?style=flat-square&logo=scipy&logoColor=white&labelColor=000000" alt="SciPy"/> <img src="https://img.shields.io/badge/Hugging%20Face-ML-FF9D00?style=flat-square&logo=huggingface&logoColor=white&labelColor=000000" alt="Hugging%20Face"/> <img src="https://img.shields.io/badge/n8n-automation-EA4B71?style=flat-square&logo=n8n&logoColor=white&labelColor=000000" alt="n8n"/> <img src="https://img.shields.io/badge/Solana-web3-9945FF?style=flat-square&logo=solana&logoColor=white&labelColor=000000" alt="Solana"/> <img src="https://img.shields.io/badge/Shopify-commerce-7AB55C?style=flat-square&logo=shopify&logoColor=white&labelColor=000000" alt="Shopify"/>
-</p>
-
-<details>
-<summary><b>📖 Full stack · 11 groups (click to expand)</b></summary>
-
-&nbsp;
-
-| Group | Tools |
-| :-- | :-- |
-| **💻 Code** | `Python` `R` `PHP` `JavaScript` `HTML` `CSS` `Bash / Zsh` `Ruby` `SQL` `Stata` |
-| **🐍 Python Libraries** | `pandas` `NumPy` `SciPy` `scikit-learn` `scikit-optimize` `category-encoders` `PyTorch` `Hugging Face Hub` `Matplotlib` `seaborn` `Plotly` `statsmodels` `Levenshtein` |
-| **🧪 Dev Toolchain** | `pytest` `tox` `Sphinx` `Read the Docs` `PyPI` `Poetry` `Setuptools` `GitHub Actions` `Coverage.py` `Bandit` `Safety` `Twine` `bump2version` `Cookiecutter` `Furo` |
-| **🗄️ Databases** | `MySQL` `SQLite` `PostgreSQL` |
-| **🛠️ Dev Tools & IDEs** | `VS Code` `Jupyter` `Colab` `RStudio` `SPSS` `DataSpell` `KNIME` `Git` `GitHub` |
-| **🤖 AI & Automation** | `Hugging Face` `n8n` `Google AI Studio` `ComfyUI` `MCP` `Grok Build` `Grok Bot` |
-| **⛓️ Web3 & On-Chain** | `Solana` `NansenAI` `DefiLlama` `Symbiosis` `Pump.fun` `StonkFun` |
-| **☁️ Platforms & Infra** | `cPanel` `Namecheap` `Cloudflare` `Azure` |
-| **🛒 Web & Commerce** | `Shopify` `Squarespace` `WooCommerce` `Framer` `WordPress` |
-| **🎨 Design & Creative** | `Illustrator` `Photoshop` `Premiere Pro` `After Effects` `Audition` `Dreamweaver` `DaVinci Resolve` `Affinity Studio` `CapCut` `Canva` `Picsart` |
-| **📣 Marketing & Growth** | `Google Analytics` `Meta Ads` `TikTok Ads` `Snapchat Ads` `X Ads` `YouTube Studio` `Mailchimp` `Buffer` `Telegram` `Discord` |
-
-</details>
+<table>
+<tr><td nowrap valign="top"><b>💻&nbsp;Code</b></td><td><nobr><img src="https://cdn.simpleicons.org/python/3776ab" height="18" alt="Python">&nbsp;Python</nobr>&ensp; <nobr><img src="https://cdn.simpleicons.org/r/276dc3" height="18" alt="R">&nbsp;R</nobr>&ensp; <nobr><img src="https://cdn.simpleicons.org/php/777bb4" height="18" alt="PHP">&nbsp;PHP</nobr>&ensp; <nobr><img src="https://cdn.simpleicons.org/javascript" height="18" alt="JavaScript">&nbsp;JavaScript</nobr>&ensp; <nobr><img src="https://cdn.simpleicons.org/html5/e34f26" height="18" alt="HTML">&nbsp;HTML</nobr>&ensp; <nobr><img src="https://cdn.simpleicons.org/css/1572b6" height="18" alt="CSS">&nbsp;CSS</nobr>&ensp; <nobr><img src="https://cdn.simpleicons.org/gnubash/4eaa25" height="18" alt="Bash / Zsh">&nbsp;Bash&nbsp;&#8288;/&#8288;&nbsp;Zsh</nobr>&ensp; <nobr><img src="https://cdn.simpleicons.org/ruby/cc342d" height="18" alt="Ruby">&nbsp;Ruby</nobr>&ensp; <nobr><img src="profiles/icons/sql.svg" height="18" alt="SQL">&nbsp;SQL</nobr>&ensp; <nobr><img src="profiles/icons/stata.svg" height="18" alt="Stata">&nbsp;Stata</nobr></td></tr>
+<tr><td nowrap valign="top"><b>🐍&nbsp;Python Libraries</b></td><td><nobr><img src="https://cdn.simpleicons.org/pandas/150458" height="18" alt="pandas">&nbsp;pandas</nobr>&ensp; <nobr><img src="https://cdn.simpleicons.org/numpy/013243" height="18" alt="NumPy">&nbsp;NumPy</nobr>&ensp; <nobr><img src="https://cdn.simpleicons.org/scipy/8caae6" height="18" alt="SciPy">&nbsp;SciPy</nobr>&ensp; <nobr><img src="https://cdn.simpleicons.org/scikitlearn/f7931e" height="18" alt="scikit-learn">&nbsp;scikit&#8209;learn</nobr>&ensp; <nobr><img src="profiles/icons/scikit-optimize.svg" height="18" alt="scikit-optimize">&nbsp;scikit&#8209;optimize</nobr>&ensp; <nobr><img src="profiles/icons/category-encoders.svg" height="18" alt="category-encoders">&nbsp;category&#8209;encoders</nobr>&ensp; <nobr><img src="https://cdn.simpleicons.org/pytorch" height="18" alt="PyTorch">&nbsp;PyTorch</nobr>&ensp; <nobr><img src="https://cdn.simpleicons.org/huggingface/ffd21e" height="18" alt="Hugging Face Hub">&nbsp;Hugging&nbsp;Face&nbsp;Hub</nobr>&ensp; <nobr><img src="profiles/icons/matplotlib.svg" height="18" alt="Matplotlib">&nbsp;Matplotlib</nobr>&ensp; <nobr><img src="profiles/icons/seaborn.svg" height="18" alt="seaborn">&nbsp;seaborn</nobr>&ensp; <nobr><img src="https://cdn.simpleicons.org/plotly/3f4f75" height="18" alt="Plotly">&nbsp;Plotly</nobr>&ensp; <nobr><img src="profiles/icons/statsmodels.svg" height="18" alt="statsmodels">&nbsp;statsmodels</nobr>&ensp; <nobr><img src="profiles/icons/levenshtein.svg" height="18" alt="Levenshtein">&nbsp;Levenshtein</nobr></td></tr>
+<tr><td nowrap valign="top"><b>🧪&nbsp;Dev Toolchain</b></td><td><nobr><img src="https://cdn.simpleicons.org/pytest/0a9edc" height="18" alt="pytest">&nbsp;pytest</nobr>&ensp; <nobr><img src="profiles/icons/tox.svg" height="18" alt="tox">&nbsp;tox</nobr>&ensp; <nobr><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/sphinx/ffffff"><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/sphinx/000000"><img src="https://cdn.simpleicons.org/sphinx/000000" height="18" alt="Sphinx"></picture>&nbsp;Sphinx</nobr>&ensp; <nobr><img src="https://cdn.simpleicons.org/readthedocs/8ca1af" height="18" alt="Read the Docs">&nbsp;Read&nbsp;the&nbsp;Docs</nobr>&ensp; <nobr><img src="https://cdn.simpleicons.org/pypi/3775a9" height="18" alt="PyPI">&nbsp;PyPI</nobr>&ensp; <nobr><img src="https://cdn.simpleicons.org/poetry/60a5fa" height="18" alt="Poetry">&nbsp;Poetry</nobr>&ensp; <nobr><img src="https://cdn.simpleicons.org/setuptools" height="18" alt="Setuptools">&nbsp;Setuptools</nobr>&ensp; <nobr><img src="https://cdn.simpleicons.org/githubactions" height="18" alt="GitHub Actions">&nbsp;GitHub&nbsp;Actions</nobr>&ensp; <nobr><img src="profiles/icons/coverage-py.svg" height="18" alt="Coverage.py">&nbsp;Coverage.py</nobr>&ensp; <nobr><img src="profiles/icons/bandit.svg" height="18" alt="Bandit">&nbsp;Bandit</nobr>&ensp; <nobr><img src="profiles/icons/safety.svg" height="18" alt="Safety">&nbsp;Safety</nobr>&ensp; <nobr><img src="profiles/icons/twine.svg" height="18" alt="Twine">&nbsp;Twine</nobr>&ensp; <nobr><img src="profiles/icons/bump2version.svg" height="18" alt="bump2version">&nbsp;bump2version</nobr>&ensp; <nobr><img src="profiles/icons/cookiecutter.svg" height="18" alt="Cookiecutter">&nbsp;Cookiecutter</nobr>&ensp; <nobr><img src="profiles/icons/furo.svg" height="18" alt="Furo">&nbsp;Furo</nobr></td></tr>
+<tr><td nowrap valign="top"><b>🗄️&nbsp;Databases</b></td><td><nobr><img src="https://cdn.simpleicons.org/mysql/4479a1" height="18" alt="MySQL">&nbsp;MySQL</nobr>&ensp; <nobr><img src="https://cdn.simpleicons.org/sqlite/003b57" height="18" alt="SQLite">&nbsp;SQLite</nobr>&ensp; <nobr><img src="https://cdn.simpleicons.org/postgresql/336791" height="18" alt="PostgreSQL">&nbsp;PostgreSQL</nobr></td></tr>
+<tr><td nowrap valign="top"><b>🛠️&nbsp;Dev Tools &amp; IDEs</b></td><td><nobr><img src="profiles/icons/vs-code.svg" height="18" alt="VS Code">&nbsp;VS&nbsp;Code</nobr>&ensp; <nobr><img src="https://cdn.simpleicons.org/jupyter/f37626" height="18" alt="Jupyter">&nbsp;Jupyter</nobr>&ensp; <nobr><img src="https://cdn.simpleicons.org/googlecolab" height="18" alt="Colab">&nbsp;Colab</nobr>&ensp; <nobr><img src="https://cdn.simpleicons.org/rstudioide" height="18" alt="RStudio">&nbsp;RStudio</nobr>&ensp; <nobr><img src="profiles/icons/spss.svg" height="18" alt="SPSS">&nbsp;SPSS</nobr>&ensp; <nobr><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/jetbrains/ffffff"><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/jetbrains"><img src="https://cdn.simpleicons.org/jetbrains" height="18" alt="DataSpell"></picture>&nbsp;DataSpell</nobr>&ensp; <nobr><img src="https://cdn.simpleicons.org/knime/fdd700" height="18" alt="KNIME">&nbsp;KNIME</nobr>&ensp; <nobr><img src="https://cdn.simpleicons.org/git/f05032" height="18" alt="Git">&nbsp;Git</nobr>&ensp; <nobr><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/ffffff"><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/github/181717"><img src="https://cdn.simpleicons.org/github/181717" height="18" alt="GitHub"></picture>&nbsp;GitHub</nobr></td></tr>
+<tr><td nowrap valign="top"><b>🤖&nbsp;AI &amp; Automation</b></td><td><nobr><img src="https://cdn.simpleicons.org/huggingface/ffd21e" height="18" alt="Hugging Face">&nbsp;Hugging&nbsp;Face</nobr>&ensp; <nobr><img src="https://cdn.simpleicons.org/n8n/ea4b71" height="18" alt="n8n">&nbsp;n8n</nobr>&ensp; <nobr><picture><source media="(prefers-color-scheme: dark)" srcset="profiles/icons/google-ai-studio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profiles/icons/google-ai-studio.svg"><img src="profiles/icons/google-ai-studio.svg" height="18" alt="Google AI Studio"></picture>&nbsp;Google&nbsp;AI&nbsp;Studio</nobr>&ensp; <nobr><img src="profiles/icons/comfyui.svg" height="18" alt="ComfyUI">&nbsp;ComfyUI</nobr>&ensp; <nobr><img src="https://cdn.simpleicons.org/modelcontextprotocol/7c3aed" height="18" alt="MCP">&nbsp;MCP</nobr>&ensp; <nobr><picture><source media="(prefers-color-scheme: dark)" srcset="profiles/icons/grok-build-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profiles/icons/grok-build.svg"><img src="profiles/icons/grok-build.svg" height="18" alt="Grok Build"></picture>&nbsp;Grok&nbsp;Build</nobr>&ensp; <nobr><img src="profiles/icons/grok-bot.svg" height="18" alt="Grok Bot">&nbsp;Grok&nbsp;Bot</nobr></td></tr>
+<tr><td nowrap valign="top"><b>⛓️&nbsp;Web3 &amp; On-Chain</b></td><td><nobr><img src="https://cdn.simpleicons.org/solana/9945ff" height="18" alt="Solana">&nbsp;Solana</nobr>&ensp; <nobr><img src="profiles/icons/nansenai.svg" height="18" alt="NansenAI">&nbsp;NansenAI</nobr>&ensp; <nobr><img src="profiles/icons/defillama.svg" height="18" alt="DefiLlama">&nbsp;DefiLlama</nobr>&ensp; <nobr><img src="profiles/icons/symbiosis.svg" height="18" alt="Symbiosis">&nbsp;Symbiosis</nobr>&ensp; <nobr><img src="profiles/icons/pump-fun.svg" height="18" alt="Pump.fun">&nbsp;Pump.fun</nobr>&ensp; <nobr><picture><source media="(prefers-color-scheme: dark)" srcset="profiles/icons/stonkfun-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profiles/icons/stonkfun.svg"><img src="profiles/icons/stonkfun.svg" height="18" alt="StonkFun"></picture>&nbsp;StonkFun</nobr></td></tr>
+<tr><td nowrap valign="top"><b>☁️&nbsp;Platforms &amp; Infra</b></td><td><nobr><img src="https://cdn.simpleicons.org/cpanel/ff6c2c" height="18" alt="cPanel">&nbsp;cPanel</nobr>&ensp; <nobr><img src="https://cdn.simpleicons.org/namecheap/de3723" height="18" alt="Namecheap">&nbsp;Namecheap</nobr>&ensp; <nobr><img src="https://cdn.simpleicons.org/cloudflare/f38020" height="18" alt="Cloudflare">&nbsp;Cloudflare</nobr>&ensp; <nobr><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="18" alt="Azure">&nbsp;Azure</nobr></td></tr>
+<tr><td nowrap valign="top"><b>🛒&nbsp;Web &amp; Commerce</b></td><td><nobr><img src="https://cdn.simpleicons.org/shopify/96bf48" height="18" alt="Shopify">&nbsp;Shopify</nobr>&ensp; <nobr><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/squarespace/ffffff"><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/squarespace/000000"><img src="https://cdn.simpleicons.org/squarespace/000000" height="18" alt="Squarespace"></picture>&nbsp;Squarespace</nobr>&ensp; <nobr><img src="https://cdn.simpleicons.org/woo" height="18" alt="WooCommerce">&nbsp;WooCommerce</nobr>&ensp; <nobr><img src="https://cdn.simpleicons.org/framer" height="18" alt="Framer">&nbsp;Framer</nobr>&ensp; <nobr><img src="https://cdn.simpleicons.org/wordpress" height="18" alt="WordPress">&nbsp;WordPress</nobr></td></tr>
+<tr><td nowrap valign="top"><b>🎨&nbsp;Design &amp; Creative</b></td><td><nobr><img src="profiles/icons/illustrator.svg" height="18" alt="Illustrator">&nbsp;Illustrator</nobr>&ensp; <nobr><img src="profiles/icons/photoshop.svg" height="18" alt="Photoshop">&nbsp;Photoshop</nobr>&ensp; <nobr><img src="profiles/icons/premiere-pro.svg" height="18" alt="Premiere Pro">&nbsp;Premiere&nbsp;Pro</nobr>&ensp; <nobr><img src="profiles/icons/after-effects.svg" height="18" alt="After Effects">&nbsp;After&nbsp;Effects</nobr>&ensp; <nobr><img src="profiles/icons/audition.svg" height="18" alt="Audition">&nbsp;Audition</nobr>&ensp; <nobr><img src="profiles/icons/dreamweaver.svg" height="18" alt="Dreamweaver">&nbsp;Dreamweaver</nobr>&ensp; <nobr><img src="https://cdn.simpleicons.org/davinciresolve" height="18" alt="DaVinci Resolve">&nbsp;DaVinci&nbsp;Resolve</nobr>&ensp; <nobr><picture><source media="(prefers-color-scheme: dark)" srcset="profiles/icons/affinity-studio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profiles/icons/affinity-studio.svg"><img src="profiles/icons/affinity-studio.svg" height="18" alt="Affinity Studio"></picture>&nbsp;Affinity&nbsp;Studio</nobr>&ensp; <nobr><picture><source media="(prefers-color-scheme: dark)" srcset="profiles/icons/capcut-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profiles/icons/capcut.svg"><img src="profiles/icons/capcut.svg" height="18" alt="CapCut"></picture>&nbsp;CapCut</nobr>&ensp; <nobr><img src="profiles/icons/canva.svg" height="18" alt="Canva">&nbsp;Canva</nobr>&ensp; <nobr><img src="https://cdn.simpleicons.org/picsart" height="18" alt="Picsart">&nbsp;Picsart</nobr></td></tr>
+<tr><td nowrap valign="top"><b>📣&nbsp;Marketing &amp; Growth</b></td><td><nobr><img src="https://cdn.simpleicons.org/googleanalytics/e37400" height="18" alt="Google Analytics">&nbsp;Google&nbsp;Analytics</nobr>&ensp; <nobr><img src="https://cdn.simpleicons.org/meta/0081fb" height="18" alt="Meta Ads">&nbsp;Meta&nbsp;Ads</nobr>&ensp; <nobr><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/tiktok/ffffff"><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/tiktok/000000"><img src="https://cdn.simpleicons.org/tiktok/000000" height="18" alt="TikTok Ads"></picture>&nbsp;TikTok&nbsp;Ads</nobr>&ensp; <nobr><img src="https://cdn.simpleicons.org/snapchat" height="18" alt="Snapchat Ads">&nbsp;Snapchat&nbsp;Ads</nobr>&ensp; <nobr><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/x/ffffff"><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/x/000000"><img src="https://cdn.simpleicons.org/x/000000" height="18" alt="X Ads"></picture>&nbsp;X&nbsp;Ads</nobr>&ensp; <nobr><img src="https://cdn.simpleicons.org/youtube/ff0000" height="18" alt="YouTube Studio">&nbsp;YouTube&nbsp;Studio</nobr>&ensp; <nobr><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/mailchimp/ffffff"><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/mailchimp/000000"><img src="https://cdn.simpleicons.org/mailchimp/000000" height="18" alt="Mailchimp"></picture>&nbsp;Mailchimp</nobr>&ensp; <nobr><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/buffer/ffffff"><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/buffer/000000"><img src="https://cdn.simpleicons.org/buffer/000000" height="18" alt="Buffer"></picture>&nbsp;Buffer</nobr>&ensp; <nobr><img src="https://cdn.simpleicons.org/telegram" height="18" alt="Telegram">&nbsp;Telegram</nobr>&ensp; <nobr><img src="https://cdn.simpleicons.org/discord" height="18" alt="Discord">&nbsp;Discord</nobr></td></tr>
+</table>
 
 ---
 
-## 🌍 Languages
+## 🌍 Languages <a href="https://georgedreemer.com/#stack"><sup>more&nbsp;→</sup></a>
 
 <div align="center">
 
@@ -62,7 +47,7 @@
 
 ---
 
-## 🎓 Academic Degrees
+## 🎓 Academic Degrees <a href="https://georgedreemer.com/#education"><sup>more&nbsp;→</sup></a>
 
 | | Degree | University | Grade |
 | :-: | :-- | :-- | :-: |
@@ -71,65 +56,25 @@
 
 ---
 
-## 📜 Certifications
+## 📜 Certifications <a href="https://georgedreemer.com/#certifications"><sup>more&nbsp;→</sup></a>
 
-<details>
-<summary><b>13 certifications (click to expand)</b></summary>
-
-&nbsp;
-
-| Certification | Issuer | |
-| :-- | :-- | :-- |
-| **Professional Data Scientist** | DataCamp | [certificate ↗](https://www.datacamp.com/completed/statement-of-accomplishment/track/61c10c7c89eda0525178ea565d88fce131b33597) |
-| **Associate Data Scientist** | DataCamp | |
-| **Google Analytics for Beginners** | Google Skillshop | [certificate ↗](https://georgedreemer.com/public_img/education/certifications/google/Google%20Analytics%20for%20Beginners.pdf) |
-| **TOEFL iBT** | Educational Testing Service | 106 / 120 · C2 |
-| **C1 Advanced (CAE)** | Cambridge Assessment English | C1 |
-| **CITI Program** · 8 research-training modules | CITI Program | Authorship · Conflict of Interest · Data Management · Internet-based Research · Plagiarism · Privacy and Confidentiality · Research Involving Human Subjects · Research Misconduct |
-
-</details>
+**DataCamp Professional Data Scientist** · DataCamp Associate Data Scientist · Google Analytics for Beginners · TOEFL iBT (106 / 120) · C1 Advanced (CAE) · CITI Program research-training modules
 
 ---
 
-## 🏆 Awards
+## 🏆 Awards <a href="https://georgedreemer.com/#awards"><sup>more&nbsp;→</sup></a>
 
-<details>
-<summary><b>5 awards (click to expand)</b></summary>
-
-&nbsp;
-
-| Award | Awarded by | Category |
-| :-- | :-- | :-- |
-| **VVM Startup Accelerator Award** | Valley Venture Mentors | Funding & Mentorship |
-| **Recognition Award of Entrepreneurial Spirit** | Grinspoon Entrepreneurship Initiative | Entrepreneurship |
-| **National Essay Award** | Israeli-Bulgarian Institute | Diplomacy |
-| **RYLA Award (RYLArian)** | Rotary International | Leadership |
-| **RYLA Debate Winner Award** | Rotary Bourgas-Pyrgos | Public Speaking |
-
-</details>
+**VVM Startup Accelerator Award** (Valley Venture Mentors) · Recognition Award of Entrepreneurial Spirit (Grinspoon Entrepreneurship Initiative) · National Essay Award · RYLA Award (RYLArian) · RYLA Debate Winner Award
 
 ---
 
-## 🤝 Organizations & Community
+## 🤝 Organizations & Community <a href="https://georgedreemer.com/#organizations"><sup>more&nbsp;→</sup></a>
 
-<details>
-<summary><b>5 organizations (click to expand)</b></summary>
-
-&nbsp;
-
-| Organization | Role |
-| :-- | :-- |
-| **Rotaract "Plovdiv-Puldin"** | Member · the youngest in the chapter |
-| **Seed Fund for Innovation** | Committee Member · student-governed venture fund with a $1M endowment |
-| **UMass Entrepreneurship Club** | Member |
-| **Berthiaume Student Innovators** | Member |
-| **Giving Back** | Mentee |
-
-</details>
+Rotaract "Plovdiv-Puldin" · Seed Fund for Innovation (committee member) · UMass Entrepreneurship Club · Berthiaume Student Innovators · Giving Back
 
 ---
 
-## 🚀 Work
+## 🚀 Work <a href="https://georgedreemer.com/#work"><sup>more&nbsp;→</sup></a>
 
 | | Venture | Domain | What it is | Links |
 | :-: | :-- | :-- | :-- | :-- |
