@@ -1,6 +1,6 @@
 # LinkedIn (linkedin.com/in/georgedreemer)
 
-Status: intro, About, all 5 Experience entries, main Education and the PreMSc entry applied (Dec 10–17, 2026). Skills review applied Dec 17, 2026. Skills at 100/100. Last updated: 2026-12-17.
+Status: intro, About, all 5 Experience entries, main Education and the PreMSc entry applied (Dec 10–17, 2026). Skills review applied Dec 17, 2026; Logistics Management and Tiktok Marketing swapped for Market Research and Negotiation. Skills at 100/100. Last updated: 2026-12-17.
 
 ## Checklist (~40 min, in order)
 
@@ -276,9 +276,8 @@ More: georgedreemer.com/work/skipschoolmakemoney · awards at georgedreemer.com/
   36. Start-ups
   37. Instagram Marketing
   38. Adobe Premiere Pro
-  39. Logistics Management
-  40. Product Management
-  41. Motion Graphics
+  39. Product Management
+  40. Motion Graphics
 - Media link: `https://georgedreemer.com/work/skipschoolmakemoney`
   - Title: `SkipSchoolMakeMoney: underground streetwear, three continents`
   - Description: `20+ collections, 12K+ followers and 1000+ orders, run end-to-end from design to fulfillment. VVM and Grinspoon award winner.`
@@ -329,9 +328,8 @@ More: georgedreemer.com/work/dreemcorp
   26. Start-ups
   27. Instagram Marketing
   28. Adobe Premiere Pro
-  29. Tiktok Marketing
-  30. Product Management
-  31. Motion Graphics
+  29. Product Management
+  30. Motion Graphics
 - Media link: `https://georgedreemer.com/work/dreemcorp`
   - Title: `DREEMCORP: creative studio & venture lab`
   - Description: `Video editing, branding and social strategy for 12+ clients and brands, from Najib Amhali to Frenna. 100+ works, 1M+ views.`
@@ -339,7 +337,8 @@ More: georgedreemer.com/work/dreemcorp
 ### Skills status (Dec 17, after the skills review)
 
 - 100/100 skills, no spare slot. Product Lifecycle Management is no longer on the profile.
-- Pending a free slot: Market Research and Negotiation on Hampshire College.
+- Deleted Logistics Management (SkipSchoolMakeMoney) and Tiktok Marketing (DREEMCORP) to free two slots.
+- Added Market Research and Negotiation on Hampshire College. Negotiation is also linked to the Negotiation Theory & Practice course.
 - Full list: see "Skills on the profile" at the bottom of this file.
 
 ## Education
@@ -422,7 +421,7 @@ More: georgedreemer.com/education/bachelors
 - Media link: `https://georgedreemer.com/education/bachelors`
   - Title: `BA Marketing & Business — Hampshire College`
   - Description: `Self-designed degree in marketing, business and entrepreneurship, with graduate coursework at UMass Isenberg.`
-- Skills (current, in profile order; Influencer Marketing, Email Marketing, Content Strategy, Instagram Marketing, MailChimp and Shopify added after the skills review (positions not recorded). Market Research and Negotiation still to add once a slot is free):
+- Skills (current, in profile order; Influencer Marketing, Email Marketing, Content Strategy, Instagram Marketing, MailChimp and Shopify added after the skills review (positions not recorded). Market Research and Negotiation added Dec 17 after two deletions):
   1. Business Growth Strategies
   2. Start-up Leadership
   3. Entrepreneurship
@@ -457,6 +456,8 @@ More: georgedreemer.com/education/bachelors
   32. Instagram Marketing
   33. MailChimp
   34. Shopify
+  35. Market Research
+  36. Negotiation
 - Skills audit against the site's course lists is still to do.
 - Full org descriptions and awards go in the dedicated Organizations and Honors & awards sections later.
 
@@ -602,49 +603,49 @@ Skill · where it is used
 46. Influencer Marketing · SkipSchoolMakeMoney, DREEMCORP, Hampshire
 47. Instagram Marketing · SkipSchoolMakeMoney, DREEMCORP, Hampshire · 1 endorsement
 48. JavaScript · CryptoPandemic, thoughtbubble
-49. Logistics Management · SkipSchoolMakeMoney · 1 endorsement
-50. Machine Learning · DataSafari, CryptoPandemic, MSc · passed LinkedIn Skill Assessment
-51. MailChimp · SkipSchoolMakeMoney, Hampshire
+49. Machine Learning · DataSafari, CryptoPandemic, MSc · passed LinkedIn Skill Assessment
+50. MailChimp · SkipSchoolMakeMoney, Hampshire
+51. Market Research · Hampshire
 52. Matplotlib · DataSafari, MSc, PreMSc
 53. Motion Graphics · CryptoPandemic, SkipSchoolMakeMoney, DREEMCORP
 54. MySQL · thoughtbubble · passed LinkedIn Skill Assessment
 55. n8n · CryptoPandemic
-56. NumPy · DataSafari, MSc, PreMSc
-57. On-Chain Analytics · CryptoPandemic
-58. Open-Source Software · DataSafari
-59. Pandas (Software) · DataSafari, MSc, PreMSc
-60. Personal Branding · DREEMCORP, Hampshire
-61. PHP · thoughtbubble · passed LinkedIn Skill Assessment
-62. Poetry · DataSafari
-63. PostgreSQL · MSc · 2 endorsements
-64. Product Design · DataSafari, thoughtbubble, SkipSchoolMakeMoney
-65. Product Management · DataSafari, CryptoPandemic, thoughtbubble, SkipSchoolMakeMoney, DREEMCORP, Hampshire
-66. pytest · DataSafari
-67. Python (Programming Language) · DataSafari, CryptoPandemic, MSc, PreMSc · passed LinkedIn Skill Assessment
-68. R (Programming Language) · MSc, PreMSc · passed LinkedIn Skill Assessment, 2 endorsements
-69. Release Engineering · DataSafari, thoughtbubble
-70. Sales & Marketing · SkipSchoolMakeMoney, Hampshire · VVM Startup Accelerator Award
-71. Scikit-Learn · DataSafari, MSc, PreMSc
-72. SciPy · DataSafari, MSc, PreMSc
-73. Seaborn · DataSafari, MSc, PreMSc
-74. Search Engine Optimization (SEO) · DataSafari, CryptoPandemic, thoughtbubble, SkipSchoolMakeMoney, DREEMCORP · Google Analytics for Beginners, passed LinkedIn Skill Assessment
-75. Sentiment Analysis · CryptoPandemic, MSc, PreMSc
-76. Shopify · SkipSchoolMakeMoney, Hampshire · 1 endorsement
-77. Social Media Marketing · CryptoPandemic, SkipSchoolMakeMoney, DREEMCORP, Hampshire · 1 endorsement
-78. Software Architecture · DataSafari, thoughtbubble
-79. Solana · CryptoPandemic
-80. Sphinx · DataSafari
-81. SQL · thoughtbubble, MSc, PreMSc · 1 endorsement
-82. Start-up Leadership · CryptoPandemic, thoughtbubble, SkipSchoolMakeMoney, DREEMCORP, Hampshire · Berthiaume Student Innovators (BSI)
-83. Start-ups · DataSafari, CryptoPandemic, thoughtbubble, SkipSchoolMakeMoney, DREEMCORP, Hampshire · Berthiaume Student Innovators (BSI)
-84. Stata · MSc
-85. Statistical Data Analysis · DataSafari, MSc, PreMSc
-86. Statistical Inference · DataSafari, MSc, PreMSc
-87. Statsmodels · DataSafari, MSc, PreMSc
-88. Streetwear · SkipSchoolMakeMoney, Hampshire
-89. Technical Documentation · DataSafari
-90. Test Automation · DataSafari
-91. Tiktok Marketing · DREEMCORP · 1 endorsement
+56. Negotiation · Hampshire, Negotiation Theory & Practice (course)
+57. NumPy · DataSafari, MSc, PreMSc
+58. On-Chain Analytics · CryptoPandemic
+59. Open-Source Software · DataSafari
+60. Pandas (Software) · DataSafari, MSc, PreMSc
+61. Personal Branding · DREEMCORP, Hampshire
+62. PHP · thoughtbubble · passed LinkedIn Skill Assessment
+63. Poetry · DataSafari
+64. PostgreSQL · MSc · 2 endorsements
+65. Product Design · DataSafari, thoughtbubble, SkipSchoolMakeMoney
+66. Product Management · DataSafari, CryptoPandemic, thoughtbubble, SkipSchoolMakeMoney, DREEMCORP, Hampshire
+67. pytest · DataSafari
+68. Python (Programming Language) · DataSafari, CryptoPandemic, MSc, PreMSc · passed LinkedIn Skill Assessment
+69. R (Programming Language) · MSc, PreMSc · passed LinkedIn Skill Assessment, 2 endorsements
+70. Release Engineering · DataSafari, thoughtbubble
+71. Sales & Marketing · SkipSchoolMakeMoney, Hampshire · VVM Startup Accelerator Award
+72. Scikit-Learn · DataSafari, MSc, PreMSc
+73. SciPy · DataSafari, MSc, PreMSc
+74. Seaborn · DataSafari, MSc, PreMSc
+75. Search Engine Optimization (SEO) · DataSafari, CryptoPandemic, thoughtbubble, SkipSchoolMakeMoney, DREEMCORP · Google Analytics for Beginners, passed LinkedIn Skill Assessment
+76. Sentiment Analysis · CryptoPandemic, MSc, PreMSc
+77. Shopify · SkipSchoolMakeMoney, Hampshire · 1 endorsement
+78. Social Media Marketing · CryptoPandemic, SkipSchoolMakeMoney, DREEMCORP, Hampshire · 1 endorsement
+79. Software Architecture · DataSafari, thoughtbubble
+80. Solana · CryptoPandemic
+81. Sphinx · DataSafari
+82. SQL · thoughtbubble, MSc, PreMSc · 1 endorsement
+83. Start-up Leadership · CryptoPandemic, thoughtbubble, SkipSchoolMakeMoney, DREEMCORP, Hampshire · Berthiaume Student Innovators (BSI)
+84. Start-ups · DataSafari, CryptoPandemic, thoughtbubble, SkipSchoolMakeMoney, DREEMCORP, Hampshire · Berthiaume Student Innovators (BSI)
+85. Stata · MSc
+86. Statistical Data Analysis · DataSafari, MSc, PreMSc
+87. Statistical Inference · DataSafari, MSc, PreMSc
+88. Statsmodels · DataSafari, MSc, PreMSc
+89. Streetwear · SkipSchoolMakeMoney, Hampshire
+90. Technical Documentation · DataSafari
+91. Test Automation · DataSafari
 92. User Authentication · thoughtbubble
 93. User Experience (UX) · DataSafari, thoughtbubble
 94. User Interface Design · thoughtbubble · 1 endorsement
