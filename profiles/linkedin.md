@@ -1,11 +1,11 @@
 # LinkedIn (linkedin.com/in/georgedreemer)
 
-Status: not yet applied. Last updated: 2026-12-09.
+Status: intro and About applied (Dec 10, 2026). Last updated: 2026-12-10.
 
 ## Checklist (~40 min, in order)
 
-1. Intro: paste the headline, set the location field to your real location (recruiters filter on it), add a black 1584×396 banner with "excellence through action."
-2. About: replace with the text below (it ends with site pointers).
+1. [x] Intro: paste the headline, set the location field to your real location (recruiters filter on it), add a black 1584×396 banner with "excellence through action."
+2. [x] About: replace with the text below (it ends with site pointers).
 3. Experience: add DataSafari and CryptoPandemic; update thoughtbubble, SSMM and DREEMCORP.
 4. Education: Groningen becomes MSc Marketing Analytics & Data Science, grade 8 / 10; refresh Hampshire.
 5. Projects: add DataSafari, the MSc thesis, the site and dreemdev; remove "Various Projects". Put the matching georgedreemer.com/work/... link in each project's URL field.
@@ -16,9 +16,13 @@ Status: not yet applied. Last updated: 2026-12-09.
 
 ## Headline
 
-Data Scientist & Developer | Python · R · SQL · Machine Learning · Data Engineering | Creator of DataSafari, an open-source Python data science library | MSc Marketing Analytics & Data Science
+Applied Dec 10. Intro fields: location `Europe`, industry `Data Infrastructure and Analytics`, school University of Groningen, current position ticked.
 
-## About (draft, 1705 chars before edits)
+Data Scientist & Developer | Machine Learning · AI · Data Engineering | Creator of DataSafari, an open-source Python library
+
+## About
+
+Applied Dec 10. Top 5 skills in the About skills box: Python, Machine Learning, Data Science, SQL, Data Engineering.
 
 Data scientist, developer and serial entrepreneur working across data science, full-stack development and web3. I connect the technical build with the product, brand and business around it.
 
@@ -36,11 +40,9 @@ Core stack: Python, R, SQL, pandas, NumPy, SciPy, scikit-learn, statsmodels, PyT
 
 Languages: English C2, Bulgarian C2, Dutch C1.
 
-Location: keep it out of the About text. The LinkedIn location field holds your real location, and Open to Work (recruiters only) lists UAE + remote.
-
 More at georgedreemer.com: work (georgedreemer.com/#work), stack (georgedreemer.com/#stack), certifications (georgedreemer.com/#certifications), awards (georgedreemer.com/#awards).
 
-About-section note: the Location paragraph above is a note to yourself. Do not paste it. The About text ends at the "More at georgedreemer.com" line, which adds about 175 characters (the limit is 2,600).
+About-section note: the About text ends at the "More at georgedreemer.com" line, which adds about 175 characters (the limit is 2,600).
 
 
 ## Skills (pin the first five)
