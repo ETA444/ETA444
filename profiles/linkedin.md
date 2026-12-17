@@ -207,7 +207,33 @@ More: georgedreemer.com/education/masters
 - Media link: `https://georgedreemer.com/education/masters`
   - Title: `MSc Marketing Analytics & Data Science — University of Groningen`
   - Description: `Coursework, grades, public code, reports and MSc thesis on willingness to share health data.`
-- Skills: already tagged, nothing added.
+- Skills (current, in profile order):
+  1. Python (Programming Language)
+  2. PostgreSQL
+  3. SQL
+  4. R (Programming Language)
+  5. Machine Learning
+  6. Data Science
+  7. Data Analysis
+  8. Data Engineering
+  9. Statistical Data Analysis
+  10. Statistical Inference
+  11. Hypothesis Testing
+  12. Hyperparameter Optimization
+  13. Sentiment Analysis
+  14. Exploratory Data Analysis
+  15. Database Design
+  16. Academic Writing
+  17. Statsmodels
+  18. SciPy
+  19. Seaborn
+  20. Matplotlib
+  21. NumPy
+  22. Scikit-Learn
+  23. Pandas (Software)
+  24. Canva
+  25. Stata
+  26. IBM SPSS
 
 ### Hampshire College · Bachelor of Arts - BA
 
@@ -228,7 +254,36 @@ More: georgedreemer.com/education/bachelors
 - Media link: `https://georgedreemer.com/education/bachelors`
   - Title: `BA Marketing & Business — Hampshire College`
   - Description: `Self-designed degree in marketing, business and entrepreneurship, with graduate coursework at UMass Isenberg.`
-- Skills: already tagged. Optional 0-slot adds: Google Analytics, Mailchimp. Skills audit against the site's course lists is still to do.
+- Skills (current, in profile order):
+  1. Business Growth Strategies
+  2. Start-up Leadership
+  3. Entrepreneurship
+  4. Product Management
+  5. Google Analytics
+  6. Adobe Photoshop
+  7. Brand Strategy
+  8. Sales & Marketing
+  9. Adobe Premiere Pro
+  10. Data Analysis
+  11. Start-ups
+  12. Social Media Marketing
+  13. Fashion Design
+  14. Academic Writing
+  15. Creative Direction
+  16. DaVinci Resolve
+  17. Adobe Illustrator
+  18. Personal Branding
+  19. Streetwear
+  20. Video Color Grading
+  21. Growth Strategies
+  22. Adobe Audition
+  23. Video Editing
+  24. Audio Mixing
+  25. After Effects
+  26. E-Commerce
+  27. Apparel
+  28. Graphic Design
+- Skills audit against the site's course lists is still to do.
 - Full org descriptions and awards go in the dedicated Organizations and Honors & awards sections later.
 
 ### University of Groningen · PreMSc (second RUG entry, applied Dec 17)
@@ -258,7 +313,30 @@ More: georgedreemer.com/education/masters
   3. `https://georgedreemer.com/education/masters`
      - Title: `Pre-MSc & MSc overview on georgedreemer.com`
      - Description: `Overview of my Pre-MSc and MSc in Marketing Analytics & Data Science at the University of Groningen, with theses and course details.`
-- Skills (top 5, already on the profile, 0 slots): Python (Programming Language), Sentiment Analysis, Statistical Data Analysis, Data Analysis, Academic Writing
+- Skills (current, in profile order; top 5 shown: Python (Programming Language), Sentiment Analysis, Statistical Data Analysis, Data Analysis, Academic Writing):
+  1. Python (Programming Language)
+  2. Sentiment Analysis
+  3. Statistical Data Analysis
+  4. Data Analysis
+  5. Academic Writing
+  6. R (Programming Language)
+  7. Exploratory Data Analysis
+  8. Statsmodels
+  9. SciPy
+  10. Data Science
+  11. Data Engineering
+  12. Hyperparameter Optimization
+  13. Machine Learning
+  14. Statistical Inference
+  15. SQL
+  16. Seaborn
+  17. Matplotlib
+  18. NumPy
+  19. Scikit-Learn
+  20. Pandas (Software)
+  21. Database Design
+  22. Hypothesis Testing
+  23. Canva
 - Thumbnails (1200×627):
   - Thesis PDF: [linkedin-media/premsc-thesis-media.png](linkedin-media/premsc-thesis-media.png) (title page), alternative [linkedin-media/premsc-thesis-figure.png](linkedin-media/premsc-thesis-figure.png) (Figure 1: Conceptual Model)
   - Code: [linkedin-media/premsc-code-media.png](linkedin-media/premsc-code-media.png) (dark editor shot of `premsc-thesis.py`, VADER scoring, lines 178–207)
