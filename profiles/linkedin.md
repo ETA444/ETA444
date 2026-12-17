@@ -1,12 +1,12 @@
 # LinkedIn (linkedin.com/in/georgedreemer)
 
-Status: intro and About applied (Dec 10, 2026). Last updated: 2026-12-10.
+Status: intro, About and all 5 Experience entries applied (Dec 10–11, 2026). Skills at 99/100. Last updated: 2026-12-11.
 
 ## Checklist (~40 min, in order)
 
 1. [x] Intro: paste the headline, set the location field to your real location (recruiters filter on it), add a black 1584×396 banner with "excellence through action."
 2. [x] About: replace with the text below (it ends with site pointers).
-3. Experience: add DataSafari and CryptoPandemic; update thoughtbubble, SSMM and DREEMCORP.
+3. [x] Experience: add DataSafari and CryptoPandemic; update thoughtbubble, SSMM and DREEMCORP.
 4. Education: Groningen becomes MSc Marketing Analytics & Data Science, grade 8 / 10; refresh Hampshire.
 5. Projects: add DataSafari, the MSc thesis, the site and dreemdev; remove "Various Projects". Put the matching georgedreemer.com/work/... link in each project's URL field.
 6. Skills: add the 15 below and pin the first 5.
@@ -51,8 +51,13 @@ Python, Machine Learning, Data Science, SQL, Data Engineering, R, Statistical An
 
 ## Experience (employment type: Self-employed)
 
-### DataSafari · Creator & Maintainer (new)
+All 5 entries applied by Dec 11. Company names are plain, without "(...)" suffixes. Notify network off; headline radio stays on (current).
 
+### DataSafari · Creator & Maintainer (added Dec 10)
+
+- Employment type: Self-employed · Location type: Remote · Start: Feb 2024 (first commit 2024-02-15) · currently working
+
+```
 Open-source Python library that simplifies complex data science tasks, compressing exploration, transformation, evaluation and prediction into a single one-liner API. One import. One function call. One plain-English report.
 
 • Architected 4-subpackage API from scratch: Explorer · Transformer · Evaluator · Predictor
@@ -68,55 +73,116 @@ Open-source Python library that simplifies complex data science tasks, compressi
 In numbers: 11 functions shipped · 10 libraries unified · 666 commits pushed · 250+ pytest tests · 136 issues closed
 Docs: datasafari.dev/docs · Code: github.com/ETA444/datasafari
 More: georgedreemer.com/work/datasafari · georgedreemer.com/#stack
+```
 
-### CryptoPandemic · Founder & Creative Director (new)
+- Skills: 31 from the DataSafari abilities list, plus GitHub (list at the bottom of this file)
+- Media link: `https://georgedreemer.com/work/datasafari`
+  - Title: `DataSafari: complex data science, one function call`
+  - Description: `Open-source Python library on PyPI. Exploration, preparation, statistical testing and ML in a one-line API. Full case study, stack and numbers.`
 
+### CryptoPandemic · Founder & Creative Director (added Dec 10)
+
+- Employment type: Self-employed · Location type: Remote · Start year: 2025
+
+```
 Web3 brand studio combining cold on-chain analytics with warm creative storytelling.
 
 • Profiled on-chain holder behaviour to identify the most effective branding styles and content formats
 • Tracked X sentiment and news cycles to time and shape cryptoon storylines
 • Coined the "cryptoon" format: narrative-driven crypto animations built on sentiment and on-chain data
+• Created 50+ branded assets adopted by the community across X, Telegram and Discord
 • Drove Bullish from ~$6M to $13M peak market cap through coordinated cryptoon drops and brand strategy
 • Drove 250K+ cross-platform impressions and 5K+ daily mentions
 • Built AI-generative content pipelines and brand tools using Google AI Studio
 
 More: georgedreemer.com/work/cryptopandemic
+```
 
-### thoughtbubble · Co-Founder & Full-Stack Developer (update)
+- Skills (top first): On-Chain Analytics, Web3, Solana, Blockchain, Sentiment Analysis, Data Analysis, Brand Strategy, Creative Direction, Generative AI, Content Strategy, Community Building, Motion Graphics, Video Editing, Adobe After Effects, Adobe Premiere Pro, Adobe Illustrator, Figma, n8n, ComfyUI, Social Media Marketing
+- Media link: `https://georgedreemer.com/work/cryptopandemic`
+  - Title: `CryptoPandemic: on-chain analytics meets creative storytelling`
+  - Description: `Web3 brand studio on Solana. Holder research, cryptoons and AI content pipelines took $BULLISH from ~$6M to a ~$13M peak.`
 
+### thoughtbubble · Co-Founder & Full-Stack Developer (updated Dec 10)
+
+- Company renamed from "thoughtbubble (Social Netowrk)" to `thoughtbubble` · Employment type: Self-employed · Location: `Amherst, Massachusetts, United States` · existing dates kept
+
+```
 Knowledge-first social network, built from scratch by two self-taught developers. Built to alpha in under a year, hand-coding every layer without a framework, CMS or boilerplate.
 
 • Built full back-end in PHP + MySQL: database, API and server-side logic
+• Co-built front-end in HTML, CSS and JavaScript: AJAX interactions, dynamic content and responsive design
 • Built all social features: feed, posts, comments, likes, pins, notifications and profiles
-• Built custom user authentication from scratch
+• Built registration, login and account management, including custom authentication from scratch
 • Collected and analyzed user data to improve engagement and retention
+• Co-designed UX for the feed, profiles and post system, iterating on direct user feedback
+• Presented the product to investors and potential partners at local startup events
 • Grew to 900+ registered users with zero ad spend
+• Secured copyright for the platform and managed legal procedures
 
+In numbers: 76+ major updates shipped · ~900 registered users · 7 back-end systems built · 7 relational databases managed
 More: georgedreemer.com/work/thoughtbubble
+```
 
-### SkipSchoolMakeMoney · Founder, Designer & Operator (update; currently listed as "SSMM")
+- Skills: Full-Stack Development, PHP, MySQL, JavaScript, HTML, CSS, SQL, Database Design, Back-End Web Development, Front-End Development, AJAX, User Authentication, User Experience (UX), Product Design, Product Management, User Acquisition, Growth Strategies, Data Analysis, Startups, and Presentations or an investor skill instead of Pitching
+- Media link: `https://georgedreemer.com/work/thoughtbubble`
+  - Title: `thoughtbubble: a knowledge-first social network, built from scratch`
+  - Description: `PHP + MySQL social network hand-coded without a framework. Custom auth, real-time notifications, 900+ users with zero ad spend.`
 
-Underground streetwear built into an international e-commerce business: 20+ collections, 12,000+ followers, and 1000s of customers across three continents.
+### SkipSchoolMakeMoney · Founder, Designer & Operator (recreated Dec 10, finished Dec 11)
+
+- Old "SSMM" entry deleted after repeated save failures and recreated as `SkipSchoolMakeMoney` · Employment type: Self-employed · Location: `Amherst, Massachusetts, United States`
+
+```
+Underground streetwear built into an international e-commerce business: 20+ collections, 12,000+ followers and 1000s of customers across three continents.
 
 • Designed 20+ collections, amounting to 200+ individual designs
-• Grew Instagram to 12,000+ followers at peak
-• Ran paid ad campaigns across Instagram, Twitter, YouTube, and Snapchat
-• Organized supply chain, packaging, and shipping to serve customers across 3 continents
-• Built 3 complete redesigns of the Shopify storefront end-to-end
+• Directed 25+ photo and video shoots across 6 countries with photographers, models and musicians
+• Grew Instagram to 12,000+ followers at peak through meme marketing, viral giveaways and influencer collaborations
+• Ran paid ad campaigns across Instagram, Twitter, YouTube and Snapchat
+• Built and grew Mailchimp mailing lists to 1000s of subscribers
+• Managed manufacturing across the US West and East coasts, later expanding to the UK and China
+• Organized supply chain, packaging and shipping to serve customers across 3 continents
+• Built 3 complete Shopify and 2 complete Squarespace storefront redesigns end-to-end
+• Integrated manufacturing and shipping APIs to automate order fulfillment and tracking
+• Set up and maintained Shopify, Mailchimp and Google Analytics for marketing, sales and analytics
 • Won the VVM Startup Accelerator Award and the Grinspoon Recognition Award for Entrepreneurial Spirit
 
+In numbers: 200+ designs released · 12K+ peak followers · 100K+ engagements · 1000+ orders fulfilled
 More: georgedreemer.com/work/skipschoolmakemoney · awards at georgedreemer.com/#awards
+```
 
-### DREEMCORP · Founder & Creative Director (update; currently says "Co-Founder")
+- Skills added Dec 11: Google Analytics, Mailchimp, Email Marketing, Influencer Marketing (plus the skills tagged on Dec 10)
+- Media link: `https://georgedreemer.com/work/skipschoolmakemoney`
+  - Title: `SkipSchoolMakeMoney: underground streetwear, three continents`
+  - Description: `20+ collections, 12K+ followers and 1000+ orders, run end-to-end from design to fulfillment. VVM and Grinspoon award winner.`
 
-Creative studio specialised in photo and video editing, graphic design, personal branding and social media strategy. 12+ clients and brands, 100+ creative and marketing assignments, 1M+ views.
+### DREEMCORP · Founder & Creative Director (updated Dec 11)
 
-• Edited long-form YouTube vlogs and short-form Reels & TikToks
-• Designed full personal-branding packages and logos in Adobe Illustrator
+- Company renamed to `DREEMCORP` · Title changed from "Co-Founder" · Location: `Europe` · Location type: Remote · existing dates kept
+
+```
+Creative studio specialised in photo and video editing, graphic design, personal branding and social media strategy. 12+ clients and brands, 100+ creative and marketing assignments, 1M+ views and 100K+ likes and comments.
+
+• Edited long-form YouTube vlogs, cutting 6+ hours of raw multicam footage into 15–20 minute narratives
+• Recut the same footage into Shorts, Reels and TikToks, edited natively for each platform
+• Built custom transitions, motion graphics, color grades and audio mixes from scratch
+• Designed full personal-branding packages and logos for clients like Amira Tahri
 • Delivered content for 12+ clients & brands, including Najib Amhali, Amira Tahri, Alistair Overeem & Frenna
 • Helped launch and shape the early content strategy of multiple client YouTube channels
 
 More: georgedreemer.com/work/dreemcorp
+```
+
+- Skills added Dec 11: DaVinci Resolve, Color Grading, Audio Mixing, Personal Branding, Canva (plus the skills tagged on Dec 10)
+- Media link: `https://georgedreemer.com/work/dreemcorp`
+  - Title: `DREEMCORP: creative studio & venture lab`
+  - Description: `Video editing, branding and social strategy for 12+ clients and brands, from Najib Amhali to Frenna. 100+ works, 1M+ views.`
+
+### Skills after the Dec 10–11 sweep
+
+- 99/100 skills, 1 spare slot. Product Lifecycle Management is still on the profile; deleting it is optional, for a 2nd spare slot.
+- Future slots come from trimming library skills, decided when the DataCamp certs are added.
 
 ## Site deep links (georgedreemer.com)
 
@@ -156,3 +222,22 @@ Notes:
 - Projects: set the URL field to the venture page (/work/...). The MSc thesis project can point to /education/masters.
 - Education: add "More: georgedreemer.com/education/masters" and "georgedreemer.com/education/bachelors" to the description of each entry.
 - Certifications: keep each credential's own URL. The About and Featured sections already cover georgedreemer.com/#certifications.
+
+## Skills master list (Dec 10, from georgedreemer.com/#stack, ~85 of 100)
+
+Top 5 (pinned via About): Python, Machine Learning, Data Science, SQL, Data Engineering
+
+- Data & ML: Statistical Analysis, Statistical Inference, Statistical Modeling, Hypothesis Testing, Data Analysis, Data Visualization, Text Mining, Time Series Analysis, Predictive Modeling, Marketing Analytics, Web Analytics
+- Languages: R, PHP, JavaScript, HTML, CSS, Bash, Ruby, Stata
+- Python stack: pandas, NumPy, SciPy, scikit-learn, statsmodels, PyTorch, Hugging Face, Matplotlib, Seaborn, Plotly
+- Engineering: pytest, Unit Testing, CI/CD, Git, GitHub, Open-Source Software, API Design, Sphinx, Poetry, Technical Documentation, Full-Stack Development, Back-End Web Development, Web Development
+- Data tools: MySQL, PostgreSQL, SQLite, Database Design, Jupyter, RStudio, SPSS, KNIME, Visual Studio Code
+- AI & automation: Generative AI, AI Agents, Multi-agent Systems, n8n, ComfyUI
+- Web3: Web3, Blockchain, Solana, On-Chain Analytics
+- Infra & commerce: Cloudflare, Microsoft Azure, Shopify, WordPress, E-commerce
+- Creative: Adobe Illustrator, Adobe Photoshop, Adobe Premiere Pro, Adobe After Effects, DaVinci Resolve, Video Editing, Graphic Design, Branding
+- Marketing & business: Google Analytics, Meta Ads, Social Media Marketing, Content Strategy, Digital Marketing, Entrepreneurship, Startups, Leadership, Public Speaking
+
+## DataSafari entry skills (Dec 10, from /work/datasafari abilities + stack)
+
+Python, Machine Learning, Exploratory Data Analysis, Hypothesis Testing, Statistical Inference, Feature Engineering, Anomaly Detection, Hyperparameter Optimization, pandas, NumPy, SciPy, scikit-learn, statsmodels, Matplotlib, Seaborn, API Design, Software Architecture, CI/CD, Test Automation, pytest, tox, Static Code Analysis, Release Engineering, Poetry, Sphinx, Technical Documentation, Open-Source Software, Product Lifecycle Management, Git
