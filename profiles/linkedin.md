@@ -1,6 +1,6 @@
 # LinkedIn (linkedin.com/in/georgedreemer)
 
-Status: intro, About, all 5 Experience entries, main Education and the PreMSc entry applied (Dec 10–17, 2026). Skills at 99/100. Last updated: 2026-12-17.
+Status: intro, About, all 5 Experience entries, main Education and the PreMSc entry applied (Dec 10–17, 2026). Skills review applied Dec 17, 2026. Skills at 100/100. Last updated: 2026-12-17.
 
 ## Checklist (~40 min, in order)
 
@@ -75,7 +75,7 @@ Docs: datasafari.dev/docs · Code: github.com/ETA444/datasafari
 More: georgedreemer.com/work/datasafari · georgedreemer.com/#stack
 ```
 
-- Skills (current, in profile order):
+- Skills (current, in profile order; R (Programming Language) removed after the skills review; top skills likely reordered to Python, Machine Learning, Data Science, Open-Source Software, CI/CD, not yet confirmed):
   1. Python (Programming Language)
   2. Open-Source Software
   3. Data Science
@@ -111,16 +111,15 @@ More: georgedreemer.com/work/datasafari · georgedreemer.com/#stack
   33. Cascading Style Sheets (CSS)
   34. Hypothesis Testing
   35. Git
-  36. R (Programming Language)
-  37. Poetry
-  38. Start-ups
-  39. User Experience (UX)
-  40. pytest
-  41. Hyperparameter Optimization
-  42. NumPy
-  43. Anomaly Detection
-  44. Product Management
-  45. Release Engineering
+  36. Poetry
+  37. Start-ups
+  38. User Experience (UX)
+  39. pytest
+  40. Hyperparameter Optimization
+  41. NumPy
+  42. Anomaly Detection
+  43. Product Management
+  44. Release Engineering
 - Media link: `https://georgedreemer.com/work/datasafari`
   - Title: `DataSafari: complex data science, one function call`
   - Description: `Open-source Python library on PyPI. Exploration, preparation, statistical testing and ML in a one-line API. Full case study, stack and numbers.`
@@ -143,7 +142,7 @@ Web3 brand studio combining cold on-chain analytics with warm creative storytell
 More: georgedreemer.com/work/cryptopandemic
 ```
 
-- Skills (current, in profile order):
+- Skills (current, in profile order; On-Chain Analytics, Sentiment Analysis and Python (Programming Language) moved up near Web3 after the skills review, exact order not recorded):
   1. Web3
   2. On-Chain Analytics
   3. HTML
@@ -301,50 +300,47 @@ Creative studio specialised in photo and video editing, graphic design, personal
 More: georgedreemer.com/work/dreemcorp
 ```
 
-- Skills (current, in profile order):
+- Skills (current, in profile order; HTML, Front-End Development, Cascading Style Sheets (CSS) and Web Design removed after the skills review):
   1. Video Editing
   2. Social Media Marketing
   3. Personal Branding
-  4. HTML
-  5. Brand Strategy
-  6. Front-End Development
-  7. Web Design
-  8. Start-up Leadership
-  9. Video Color Grading
-  10. Graphic Design
-  11. After Effects
-  12. Google Analytics
-  13. Adobe Illustrator
-  14. YouTube Marketing
-  15. Search Engine Optimization (SEO)
-  16. Creative Direction
-  17. Audio Mixing
-  18. Email Marketing
-  19. Adobe Photoshop
-  20. Growth Strategies
-  21. Entrepreneurship
-  22. Affinity
-  23. Adobe Audition
-  24. Influencer Marketing
-  25. DaVinci Resolve
-  26. Cascading Style Sheets (CSS)
-  27. Canva
-  28. Community Building
-  29. Content Strategy
-  30. Start-ups
-  31. Instagram Marketing
-  32. Adobe Premiere Pro
-  33. Tiktok Marketing
-  34. Product Management
-  35. Motion Graphics
+  4. Brand Strategy
+  5. Start-up Leadership
+  6. Video Color Grading
+  7. Graphic Design
+  8. After Effects
+  9. Google Analytics
+  10. Adobe Illustrator
+  11. YouTube Marketing
+  12. Search Engine Optimization (SEO)
+  13. Creative Direction
+  14. Audio Mixing
+  15. Email Marketing
+  16. Adobe Photoshop
+  17. Growth Strategies
+  18. Entrepreneurship
+  19. Affinity
+  20. Adobe Audition
+  21. Influencer Marketing
+  22. DaVinci Resolve
+  23. Canva
+  24. Community Building
+  25. Content Strategy
+  26. Start-ups
+  27. Instagram Marketing
+  28. Adobe Premiere Pro
+  29. Tiktok Marketing
+  30. Product Management
+  31. Motion Graphics
 - Media link: `https://georgedreemer.com/work/dreemcorp`
   - Title: `DREEMCORP: creative studio & venture lab`
   - Description: `Video editing, branding and social strategy for 12+ clients and brands, from Najib Amhali to Frenna. 100+ works, 1M+ views.`
 
-### Skills after the Dec 10–11 sweep
+### Skills status (Dec 17, after the skills review)
 
-- 99/100 skills, 1 spare slot. Product Lifecycle Management is still on the profile; deleting it is optional, for a 2nd spare slot.
-- Future slots come from trimming library skills, decided when the DataCamp certs are added.
+- 100/100 skills, no spare slot. Product Lifecycle Management is no longer on the profile.
+- Pending a free slot: Market Research and Negotiation on Hampshire College.
+- Full list: see "Skills on the profile" at the bottom of this file.
 
 ## Education
 
@@ -369,7 +365,7 @@ More: georgedreemer.com/education/masters
 - Media link: `https://georgedreemer.com/education/masters`
   - Title: `MSc Marketing Analytics & Data Science — University of Groningen`
   - Description: `Coursework, grades, public code, reports and MSc thesis on willingness to share health data.`
-- Thesis media links (to add):
+- Thesis media links (added Dec 17; LinkedIn keeps its own order, and the overview link https://georgedreemer.com/education/masters may be hidden by a LinkedIn display bug):
   1. `https://georgedreemer.com/education/masters#thesis`
      - Title: `MSc thesis: Willingness to Share Health Data in Italy`
      - Description: `Thesis section on georgedreemer.com: discrete-choice-experiment study of 329 respondents in Italy, analysed with latent class and conditional logit models in Stata and R. Grade: 8 / 10.`
@@ -378,7 +374,7 @@ More: georgedreemer.com/education/masters
      - Title: `MSc thesis analysis code (R)`
      - Description: `R script for the MSc thesis, with outputs kept in comments for audit. The analysis code is redacted for privacy and available on request.`
      - Thumbnail: [linkedin-media/msc-thesis-code-media.png](linkedin-media/msc-thesis-code-media.png) (dark editor shot of `msc-thesis.R`, showing the redaction notice)
-- Skills (current, in profile order):
+- Skills (current, in profile order; Git added after the skills review (position not recorded)):
   1. Python (Programming Language)
   2. PostgreSQL
   3. SQL
@@ -405,6 +401,7 @@ More: georgedreemer.com/education/masters
   24. Canva
   25. Stata
   26. IBM SPSS
+  27. Git
 
 ### Hampshire College · Bachelor of Arts - BA
 
@@ -425,7 +422,7 @@ More: georgedreemer.com/education/bachelors
 - Media link: `https://georgedreemer.com/education/bachelors`
   - Title: `BA Marketing & Business — Hampshire College`
   - Description: `Self-designed degree in marketing, business and entrepreneurship, with graduate coursework at UMass Isenberg.`
-- Skills (current, in profile order):
+- Skills (current, in profile order; Influencer Marketing, Email Marketing, Content Strategy, Instagram Marketing, MailChimp and Shopify added after the skills review (positions not recorded). Market Research and Negotiation still to add once a slot is free):
   1. Business Growth Strategies
   2. Start-up Leadership
   3. Entrepreneurship
@@ -454,6 +451,12 @@ More: georgedreemer.com/education/bachelors
   26. E-Commerce
   27. Apparel
   28. Graphic Design
+  29. Influencer Marketing
+  30. Email Marketing
+  31. Content Strategy
+  32. Instagram Marketing
+  33. MailChimp
+  34. Shopify
 - Skills audit against the site's course lists is still to do.
 - Full org descriptions and awards go in the dedicated Organizations and Honors & awards sections later.
 
@@ -484,7 +487,7 @@ More: georgedreemer.com/education/masters
   3. `https://georgedreemer.com/education/masters`
      - Title: `Pre-MSc & MSc overview on georgedreemer.com`
      - Description: `Overview of my Pre-MSc and MSc in Marketing Analytics & Data Science at the University of Groningen, with theses and course details.`
-- Skills (current, in profile order; top 5 shown: Python (Programming Language), Sentiment Analysis, Statistical Data Analysis, Data Analysis, Academic Writing):
+- Skills (current, in profile order; Hyperparameter Optimization, Machine Learning, Data Engineering and Canva removed after the skills review):
   1. Python (Programming Language)
   2. Sentiment Analysis
   3. Statistical Data Analysis
@@ -495,19 +498,15 @@ More: georgedreemer.com/education/masters
   8. Statsmodels
   9. SciPy
   10. Data Science
-  11. Data Engineering
-  12. Hyperparameter Optimization
-  13. Machine Learning
-  14. Statistical Inference
-  15. SQL
-  16. Seaborn
-  17. Matplotlib
-  18. NumPy
-  19. Scikit-Learn
-  20. Pandas (Software)
-  21. Database Design
-  22. Hypothesis Testing
-  23. Canva
+  11. Statistical Inference
+  12. SQL
+  13. Seaborn
+  14. Matplotlib
+  15. NumPy
+  16. Scikit-Learn
+  17. Pandas (Software)
+  18. Database Design
+  19. Hypothesis Testing
 - Thumbnails (1200×627):
   - Thesis PDF: [linkedin-media/premsc-thesis-media.png](linkedin-media/premsc-thesis-media.png) (title page), alternative [linkedin-media/premsc-thesis-figure.png](linkedin-media/premsc-thesis-figure.png) (Figure 1: Conceptual Model)
   - Code: [linkedin-media/premsc-code-media.png](linkedin-media/premsc-code-media.png) (dark editor shot of `premsc-thesis.py`, VADER scoring, lines 178–207)
@@ -551,21 +550,107 @@ Notes:
 - Education: add "More: georgedreemer.com/education/masters" and "georgedreemer.com/education/bachelors" to the description of each entry.
 - Certifications: keep each credential's own URL. The About and Featured sections already cover georgedreemer.com/#certifications.
 
-## Skills master list (Dec 10, from georgedreemer.com/#stack, ~85 of 100)
+## Skills on the profile (Dec 17, 2026: 100/100, from the LinkedIn skills page export)
 
-Top 5 (pinned via About): Python, Machine Learning, Data Science, SQL, Data Engineering
+Skill · where it is used
 
-- Data & ML: Statistical Analysis, Statistical Inference, Statistical Modeling, Hypothesis Testing, Data Analysis, Data Visualization, Text Mining, Time Series Analysis, Predictive Modeling, Marketing Analytics, Web Analytics
-- Languages: R, PHP, JavaScript, HTML, CSS, Bash, Ruby, Stata
-- Python stack: pandas, NumPy, SciPy, scikit-learn, statsmodels, PyTorch, Hugging Face, Matplotlib, Seaborn, Plotly
-- Engineering: pytest, Unit Testing, CI/CD, Git, GitHub, Open-Source Software, API Design, Sphinx, Poetry, Technical Documentation, Full-Stack Development, Back-End Web Development, Web Development
-- Data tools: MySQL, PostgreSQL, SQLite, Database Design, Jupyter, RStudio, SPSS, KNIME, Visual Studio Code
-- AI & automation: Generative AI, AI Agents, Multi-agent Systems, n8n, ComfyUI
-- Web3: Web3, Blockchain, Solana, On-Chain Analytics
-- Infra & commerce: Cloudflare, Microsoft Azure, Shopify, WordPress, E-commerce
-- Creative: Adobe Illustrator, Adobe Photoshop, Adobe Premiere Pro, Adobe After Effects, DaVinci Resolve, Video Editing, Graphic Design, Branding
-- Marketing & business: Google Analytics, Meta Ads, Social Media Marketing, Content Strategy, Digital Marketing, Entrepreneurship, Startups, Leadership, Public Speaking
-
-## DataSafari entry skills (Dec 10, from /work/datasafari abilities + stack)
-
-Python, Machine Learning, Exploratory Data Analysis, Hypothesis Testing, Statistical Inference, Feature Engineering, Anomaly Detection, Hyperparameter Optimization, pandas, NumPy, SciPy, scikit-learn, statsmodels, Matplotlib, Seaborn, API Design, Software Architecture, CI/CD, Test Automation, pytest, tox, Static Code Analysis, Release Engineering, Poetry, Sphinx, Technical Documentation, Open-Source Software, Product Lifecycle Management, Git
+1. Academic Writing · MSc, PreMSc, Hampshire · also listed under Academic Authorship, Plagiarism
+2. Adobe Audition · CryptoPandemic, SkipSchoolMakeMoney, DREEMCORP, Hampshire · 1 endorsement
+3. Adobe Illustrator · DataSafari, CryptoPandemic, thoughtbubble, SkipSchoolMakeMoney, DREEMCORP, Hampshire · passed LinkedIn Skill Assessment
+4. Adobe Photoshop · DataSafari, CryptoPandemic, SkipSchoolMakeMoney, DREEMCORP, Hampshire · passed LinkedIn Skill Assessment
+5. Adobe Premiere Pro · CryptoPandemic, SkipSchoolMakeMoney, DREEMCORP, Hampshire
+6. Affinity · DataSafari, CryptoPandemic, DREEMCORP
+7. After Effects · CryptoPandemic, SkipSchoolMakeMoney, DREEMCORP, Hampshire
+8. AJAX · thoughtbubble
+9. Anomaly Detection · DataSafari
+10. Apparel · SkipSchoolMakeMoney, Hampshire · VVM Startup Accelerator Award
+11. Audio Mixing · CryptoPandemic, SkipSchoolMakeMoney, DREEMCORP, Hampshire
+12. Back-End Web Development · thoughtbubble
+13. Blockchain · CryptoPandemic
+14. Brand Strategy · CryptoPandemic, SkipSchoolMakeMoney, DREEMCORP, Hampshire
+15. Business Growth Strategies · thoughtbubble, SkipSchoolMakeMoney, Hampshire · Seed Fund for Innovation (SFI)
+16. Canva · DREEMCORP, MSc
+17. Cascading Style Sheets (CSS) · DataSafari, CryptoPandemic, thoughtbubble, SkipSchoolMakeMoney · passed LinkedIn Skill Assessment
+18. ComfyUI · CryptoPandemic
+19. Community Building · CryptoPandemic, thoughtbubble, SkipSchoolMakeMoney, DREEMCORP · Rotaract "Plovdiv-Puldin", Berthiaume Student Innovators (BSI)
+20. Content Strategy · CryptoPandemic, SkipSchoolMakeMoney, DREEMCORP, Hampshire
+21. Continuous Integration and Continuous Delivery (CI/CD) · DataSafari
+22. Creative Direction · CryptoPandemic, SkipSchoolMakeMoney, DREEMCORP, Hampshire
+23. Data Analysis · DataSafari, CryptoPandemic, thoughtbubble, MSc, PreMSc, Hampshire · also listed under Data Management
+24. Data Engineering · DataSafari, thoughtbubble, MSc · also listed under Data Management
+25. Data Science · DataSafari, MSc, PreMSc · also listed under Data Management
+26. Database Design · thoughtbubble, MSc, PreMSc
+27. DaVinci Resolve · CryptoPandemic, SkipSchoolMakeMoney, DREEMCORP, Hampshire
+28. E-Commerce · SkipSchoolMakeMoney, Hampshire
+29. Email Marketing · SkipSchoolMakeMoney, DREEMCORP, Hampshire
+30. Entrepreneurship · DataSafari, CryptoPandemic, thoughtbubble, SkipSchoolMakeMoney, DREEMCORP, Hampshire · Berthiaume Student Innovators (BSI)
+31. Exploratory Data Analysis · DataSafari, CryptoPandemic, MSc, PreMSc
+32. Fashion Design · SkipSchoolMakeMoney, Hampshire · 1 endorsement
+33. Feature Engineering · DataSafari, thoughtbubble
+34. Front-End Development · DataSafari, CryptoPandemic, thoughtbubble, SkipSchoolMakeMoney · passed LinkedIn Skill Assessment
+35. Full-Stack Development · thoughtbubble
+36. Generative AI · CryptoPandemic
+37. Git · DataSafari, CryptoPandemic, MSc
+38. GitHub · DataSafari
+39. Google Analytics · SkipSchoolMakeMoney, DREEMCORP, Hampshire · Google Analytics for Beginners
+40. Graphic Design · DataSafari, CryptoPandemic, thoughtbubble, SkipSchoolMakeMoney, DREEMCORP, Hampshire · 1 endorsement
+41. Growth Strategies · CryptoPandemic, thoughtbubble, SkipSchoolMakeMoney, DREEMCORP, Hampshire
+42. HTML · DataSafari, CryptoPandemic, thoughtbubble, SkipSchoolMakeMoney · passed LinkedIn Skill Assessment
+43. Hyperparameter Optimization · DataSafari, MSc
+44. Hypothesis Testing · DataSafari, MSc, PreMSc
+45. IBM SPSS · MSc
+46. Influencer Marketing · SkipSchoolMakeMoney, DREEMCORP, Hampshire
+47. Instagram Marketing · SkipSchoolMakeMoney, DREEMCORP, Hampshire · 1 endorsement
+48. JavaScript · CryptoPandemic, thoughtbubble
+49. Logistics Management · SkipSchoolMakeMoney · 1 endorsement
+50. Machine Learning · DataSafari, CryptoPandemic, MSc · passed LinkedIn Skill Assessment
+51. MailChimp · SkipSchoolMakeMoney, Hampshire
+52. Matplotlib · DataSafari, MSc, PreMSc
+53. Motion Graphics · CryptoPandemic, SkipSchoolMakeMoney, DREEMCORP
+54. MySQL · thoughtbubble · passed LinkedIn Skill Assessment
+55. n8n · CryptoPandemic
+56. NumPy · DataSafari, MSc, PreMSc
+57. On-Chain Analytics · CryptoPandemic
+58. Open-Source Software · DataSafari
+59. Pandas (Software) · DataSafari, MSc, PreMSc
+60. Personal Branding · DREEMCORP, Hampshire
+61. PHP · thoughtbubble · passed LinkedIn Skill Assessment
+62. Poetry · DataSafari
+63. PostgreSQL · MSc · 2 endorsements
+64. Product Design · DataSafari, thoughtbubble, SkipSchoolMakeMoney
+65. Product Management · DataSafari, CryptoPandemic, thoughtbubble, SkipSchoolMakeMoney, DREEMCORP, Hampshire
+66. pytest · DataSafari
+67. Python (Programming Language) · DataSafari, CryptoPandemic, MSc, PreMSc · passed LinkedIn Skill Assessment
+68. R (Programming Language) · MSc, PreMSc · passed LinkedIn Skill Assessment, 2 endorsements
+69. Release Engineering · DataSafari, thoughtbubble
+70. Sales & Marketing · SkipSchoolMakeMoney, Hampshire · VVM Startup Accelerator Award
+71. Scikit-Learn · DataSafari, MSc, PreMSc
+72. SciPy · DataSafari, MSc, PreMSc
+73. Seaborn · DataSafari, MSc, PreMSc
+74. Search Engine Optimization (SEO) · DataSafari, CryptoPandemic, thoughtbubble, SkipSchoolMakeMoney, DREEMCORP · Google Analytics for Beginners, passed LinkedIn Skill Assessment
+75. Sentiment Analysis · CryptoPandemic, MSc, PreMSc
+76. Shopify · SkipSchoolMakeMoney, Hampshire · 1 endorsement
+77. Social Media Marketing · CryptoPandemic, SkipSchoolMakeMoney, DREEMCORP, Hampshire · 1 endorsement
+78. Software Architecture · DataSafari, thoughtbubble
+79. Solana · CryptoPandemic
+80. Sphinx · DataSafari
+81. SQL · thoughtbubble, MSc, PreMSc · 1 endorsement
+82. Start-up Leadership · CryptoPandemic, thoughtbubble, SkipSchoolMakeMoney, DREEMCORP, Hampshire · Berthiaume Student Innovators (BSI)
+83. Start-ups · DataSafari, CryptoPandemic, thoughtbubble, SkipSchoolMakeMoney, DREEMCORP, Hampshire · Berthiaume Student Innovators (BSI)
+84. Stata · MSc
+85. Statistical Data Analysis · DataSafari, MSc, PreMSc
+86. Statistical Inference · DataSafari, MSc, PreMSc
+87. Statsmodels · DataSafari, MSc, PreMSc
+88. Streetwear · SkipSchoolMakeMoney, Hampshire
+89. Technical Documentation · DataSafari
+90. Test Automation · DataSafari
+91. Tiktok Marketing · DREEMCORP · 1 endorsement
+92. User Authentication · thoughtbubble
+93. User Experience (UX) · DataSafari, thoughtbubble
+94. User Interface Design · thoughtbubble · 1 endorsement
+95. Video Color Grading · CryptoPandemic, SkipSchoolMakeMoney, DREEMCORP, Hampshire
+96. Video Editing · CryptoPandemic, SkipSchoolMakeMoney, DREEMCORP, Hampshire
+97. Web Design · DataSafari, CryptoPandemic, thoughtbubble, SkipSchoolMakeMoney · 1 endorsement
+98. Web Development · thoughtbubble · 1 endorsement
+99. Web3 · CryptoPandemic
+100. YouTube Marketing · SkipSchoolMakeMoney, DREEMCORP · 1 endorsement
