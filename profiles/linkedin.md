@@ -369,6 +369,15 @@ More: georgedreemer.com/education/masters
 - Media link: `https://georgedreemer.com/education/masters`
   - Title: `MSc Marketing Analytics & Data Science — University of Groningen`
   - Description: `Coursework, grades, public code, reports and MSc thesis on willingness to share health data.`
+- Thesis media links (to add):
+  1. `https://georgedreemer.com/education/masters#thesis`
+     - Title: `MSc thesis: Willingness to Share Health Data in Italy`
+     - Description: `Thesis section on georgedreemer.com: discrete-choice-experiment study of 329 respondents in Italy, analysed with latent class and conditional logit models in Stata and R. Grade: 8 / 10.`
+     - Thumbnail: [linkedin-media/msc-thesis-figure.png](linkedin-media/msc-thesis-figure.png) (Figure 6: Average Relative Importance of Attributes)
+  2. `https://github.com/ETA444/msc_mads/blob/main/theses/msc-thesis.R`
+     - Title: `MSc thesis analysis code (R)`
+     - Description: `R script for the MSc thesis, with outputs kept in comments for audit. The analysis code is redacted for privacy and available on request.`
+     - Thumbnail: [linkedin-media/msc-thesis-code-media.png](linkedin-media/msc-thesis-code-media.png) (dark editor shot of `msc-thesis.R`, showing the redaction notice)
 - Skills (current, in profile order):
   1. Python (Programming Language)
   2. PostgreSQL
