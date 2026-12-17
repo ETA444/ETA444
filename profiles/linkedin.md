@@ -1,13 +1,13 @@
 # LinkedIn (linkedin.com/in/georgedreemer)
 
-Status: intro, About and all 5 Experience entries applied (Dec 10–11, 2026). Skills at 99/100. Last updated: 2026-12-11.
+Status: intro, About, all 5 Experience entries and main Education (RUG MSc + Hampshire) applied (Dec 10–11, 2026). Skills at 99/100. Last updated: 2026-12-11.
 
 ## Checklist (~40 min, in order)
 
 1. [x] Intro: paste the headline, set the location field to your real location (recruiters filter on it), add a black 1584×396 banner with "excellence through action."
 2. [x] About: replace with the text below (it ends with site pointers).
 3. [x] Experience: add DataSafari and CryptoPandemic; update thoughtbubble, SSMM and DREEMCORP.
-4. Education: Groningen becomes MSc Marketing Analytics & Data Science, grade 8 / 10; refresh Hampshire.
+4. [x] Education: Groningen becomes MSc Marketing Analytics & Data Science, grade 8 / 10; refresh Hampshire.
 5. Projects: add DataSafari, the MSc thesis, the site and dreemdev; remove "Various Projects". Put the matching georgedreemer.com/work/... link in each project's URL field.
 6. Skills: add the 15 below and pin the first 5.
 7. Featured: add the link cards from "Site deep links" below, plus the graduation post.
@@ -183,6 +183,53 @@ More: georgedreemer.com/work/dreemcorp
 
 - 99/100 skills, 1 spare slot. Product Lifecycle Management is still on the profile; deleting it is optional, for a 2nd spare slot.
 - Future slots come from trimming library skills, decided when the DataCamp certs are added.
+
+## Education
+
+Main education applied Dec 11. Next: PreMSc (second RUG entry), older schools polish, and a skills audit against the site's course lists.
+
+### University of Groningen · Master of Science - MSc
+
+- Field of study: `Marketing Analytics & Data Science`
+- Grade: `8 / 10`
+
+```
+Graduate program at the Faculty of Economics and Business focused on applied statistics, machine learning, data science, and data engineering.
+
+• Covered statistical learning, machine learning, text mining, sentiment analysis, time-series analysis, market modelling, and data engineering
+• Used Python, R, SQL, Stata, and SPSS across coursework, research projects, and public code repositories
+• Thesis: Willingness to share health data, using discrete-choice-experiment and latent-class analysis (grade: 8 / 10)
+• Program average: 8 / 10 (at UG only ~14% of grades awarded are an 8 and ~2.7% are a 9)
+
+More: georgedreemer.com/education/masters
+```
+
+- Media link: `https://georgedreemer.com/education/masters`
+  - Title: `MSc Marketing Analytics & Data Science — University of Groningen`
+  - Description: `Coursework, grades, public code, reports and MSc thesis on willingness to share health data.`
+- Skills: already tagged, nothing added.
+
+### Hampshire College · Bachelor of Arts - BA
+
+- Field of study: `Marketing & Business`
+- Grade: `3.81 / 4.0 (estimated)`
+- Activities and societies (org names only): `Seed Fund for Innovation (SFI), Berthiaume Student Innovators (BSI), UMass Entrepreneurship Club`
+
+```
+Four-year, self-designed degree in marketing, business, and entrepreneurship (#6 Forbes Most Entrepreneurial Colleges).
+
+• Focused on marketing research, consumer behaviour, text analytics, business fundamentals, visual communication, and negotiation
+• Completed Five College Consortium coursework: accounting at Smith College and graduate-level courses in Internet Business, Business Law, and Negotiation Theory & Practice at UMass Amherst's Isenberg School of Management
+• Built and operated SkipSchoolMakeMoney alongside coursework; served on Hampshire's student-run Seed Fund for Innovation, evaluating venture pitches and voting on funding decisions
+
+More: georgedreemer.com/education/bachelors
+```
+
+- Media link: `https://georgedreemer.com/education/bachelors`
+  - Title: `BA Marketing & Business — Hampshire College`
+  - Description: `Self-designed degree in marketing, business and entrepreneurship, with graduate coursework at UMass Isenberg.`
+- Skills: already tagged. Optional 0-slot adds: Google Analytics, Mailchimp. Skills audit against the site's course lists is still to do.
+- Full org descriptions and awards go in the dedicated Organizations and Honors & awards sections later.
 
 ## Site deep links (georgedreemer.com)
 
