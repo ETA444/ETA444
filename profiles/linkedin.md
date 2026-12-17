@@ -620,6 +620,31 @@ Docs: datasafari.dev/docs · Code: github.com/ETA444/datasafari
      - Title: `DataSafari Documentation`
      - Description: `Full Sphinx docs site: API reference, guides and examples for all 11 functions.`
 
+### MSc Thesis: Willingness to Share Health Data in Italy (added Dec 17)
+
+- Dates: set by George on LinkedIn (months not recorded here)
+- Associated with: University of Groningen (MSc)
+- Skills: R (Programming Language), Stata, Statistical Data Analysis, Research
+
+```
+What makes people willing to share their health data beyond its original use? Analysed discrete-choice-experiment data from 329 respondents in Italy to see how the original collector, the new data user, the purpose of reuse, consent and external review shape that decision.
+
+• Compared 5 models in Stata (3 latent class specifications, conditional logit, logistic regression), judged by AIC and log-likelihood
+• Found 2 latent preference groups (46.5% / 53.5% of respondents)
+• Calculated the average relative importance of each attribute from the primary model
+• Analysis in R & Stata 17 · Grade: 8 / 10
+```
+
+- Media links (the education entry already holds the site and code links):
+  1. `https://georgedreemer.com/downloads/academic/georgedreemer-msc-thesis_paper.pdf`
+     - Title: `MSc thesis: full paper`
+     - Description: `Willingness to Share Health Data in Italy: Investigation under a Multi-context Paradigm with DCE Data.`
+     - Thumbnail: [linkedin-media/msc-thesis-paper.png](linkedin-media/msc-thesis-paper.png) (cropped paper cover)
+  2. `https://georgedreemer.com/downloads/academic/georgedreemer-msc-thesis_defenseslides.pdf`
+     - Title: `MSc thesis: defence slides`
+     - Description: `Slides from the thesis defence: research question, models and key findings.`
+     - Thumbnail: [linkedin-media/msc-thesis-slides.png](linkedin-media/msc-thesis-slides.png) (title slide)
+
 ## Site deep links (georgedreemer.com)
 
 Verified anchors on the live site: #stack, #education, #certifications, #awards, #organizations, #work. Venture pages: /work/datasafari, /work/cryptopandemic, /work/skipschoolmakemoney, /work/dreemcorp, /work/thoughtbubble. Degree pages: /education/masters, /education/bachelors.
