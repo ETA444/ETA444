@@ -645,6 +645,30 @@ What makes people willing to share their health data beyond its original use? An
      - Description: `Slides from the thesis defence: research question, models and key findings.`
      - Thumbnail: [linkedin-media/msc-thesis-slides.png](linkedin-media/msc-thesis-slides.png) (title slide)
 
+### georgedreemer.com: multilingual portfolio, readable by AI (added Dec 17)
+
+- Dates: set by George on LinkedIn (start month not recorded here)
+- Associated with: none (no venture to sit under; other sites such as datasafari.dev stay under their ventures, and Anabolic Musick stays under DREEMCORP)
+- Skills: HTML, CSS, JavaScript, Search Engine Optimization (SEO)
+
+```
+Personal portfolio and CV site, hand-built and published in 9 languages: English, Dutch, French, German, Hebrew, Arabic, Bulgarian, Russian and Chinese, including right-to-left layouts for Hebrew and Arabic.
+
+• Agent-ready: passed Cloudflare's agent readiness checklist
+• Every page has a Markdown twin, plus llms.txt and llms-full.txt so AI assistants and recruiters' tools can read the whole site cleanly
+• Machine-readable cv.json in JSON Resume format and an auto-generated recruiter FAQ
+• Static HTML with a build step that syncs shared assets across all pages
+• Deployed via a scripted bundle to cPanel hosting, behind Cloudflare
+```
+
+- Media links:
+  1. `https://georgedreemer.com`
+     - Title: `georgedreemer.com`
+     - Description: `Portfolio, ventures, education and certifications, in 9 languages.`
+  2. `https://github.com/ETA444/georgedreemer.com`
+     - Title: `georgedreemer.com on GitHub`
+     - Description: `Full source of the site: pages, Markdown twins, build and deploy scripts.`
+
 ## Site deep links (georgedreemer.com)
 
 Verified anchors on the live site: #stack, #education, #certifications, #awards, #organizations, #work. Venture pages: /work/datasafari, /work/cryptopandemic, /work/skipschoolmakemoney, /work/dreemcorp, /work/thoughtbubble. Degree pages: /education/masters, /education/bachelors.
