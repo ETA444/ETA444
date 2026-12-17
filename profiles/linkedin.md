@@ -593,6 +593,33 @@ Note: `IA-0200` is Hampshire's shared code for advanced independent studies, so 
 
 Note: the 6 MSc courses without a code here (Business Ethics, Data Engineering for MADS, Data Science Methods for MADS, Digital Marketing Intelligence, Market Models, Retail & Omnichannel Marketing) were added Dec 17 from the course names on georgedreemer.com/education/masters. Their codes aren't recorded here.
 
+## Projects (Dec 17, 2026: "Various Projects" deleted)
+
+### DataSafari: one-liner data science library for Python (added Dec 17)
+
+- Dates: Feb 2024 – present (currently working on this project)
+- Associated with: DataSafari (experience)
+- Skills: Python (Programming Language), Open-Source Software, Machine Learning, Statistical Inference, pytest
+
+```
+Open-source Python library that turns exploration, transformation, evaluation and prediction into single function calls with plain-English reports.
+
+• 4 subpackages: Explorer, Transformer, Evaluator, Predictor
+• predict_hypothesis() detects variable types, checks assumptions and runs the right statistical test automatically
+• predict_ml() ranks models with a composite score and tunes hyperparameters automatically
+• 250+ pytest tests, full GitHub Actions CI/CD, published on PyPI
+
+Docs: datasafari.dev/docs · Code: github.com/ETA444/datasafari
+```
+
+- Media links:
+  1. `https://github.com/ETA444/datasafari`
+     - Title: `DataSafari on GitHub`
+     - Description: `Source code, 666 commits, 136 closed issues and the full CI/CD pipeline.`
+  2. `https://datasafari.dev/docs`
+     - Title: `DataSafari Documentation`
+     - Description: `Full Sphinx docs site: API reference, guides and examples for all 11 functions.`
+
 ## Site deep links (georgedreemer.com)
 
 Verified anchors on the live site: #stack, #education, #certifications, #awards, #organizations, #work. Venture pages: /work/datasafari, /work/cryptopandemic, /work/skipschoolmakemoney, /work/dreemcorp, /work/thoughtbubble. Degree pages: /education/masters, /education/bachelors.
