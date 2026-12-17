@@ -75,7 +75,52 @@ Docs: datasafari.dev/docs · Code: github.com/ETA444/datasafari
 More: georgedreemer.com/work/datasafari · georgedreemer.com/#stack
 ```
 
-- Skills: 31 from the DataSafari abilities list, plus GitHub (list at the bottom of this file)
+- Skills (current, in profile order):
+  1. Python (Programming Language)
+  2. Open-Source Software
+  3. Data Science
+  4. Data Engineering
+  5. Machine Learning
+  6. HTML
+  7. Continuous Integration and Continuous Delivery (CI/CD)
+  8. Feature Engineering
+  9. Front-End Development
+  10. Web Design
+  11. Software Architecture
+  12. Statistical Data Analysis
+  13. Graphic Design
+  14. Technical Documentation
+  15. Statsmodels
+  16. SciPy
+  17. Adobe Illustrator
+  18. Scikit-Learn
+  19. Exploratory Data Analysis
+  20. Sphinx
+  21. Search Engine Optimization (SEO)
+  22. Matplotlib
+  23. GitHub
+  24. Test Automation
+  25. Statistical Inference
+  26. Adobe Photoshop
+  27. Seaborn
+  28. Entrepreneurship
+  29. Data Analysis
+  30. Affinity
+  31. Pandas (Software)
+  32. Product Design
+  33. Cascading Style Sheets (CSS)
+  34. Hypothesis Testing
+  35. Git
+  36. R (Programming Language)
+  37. Poetry
+  38. Start-ups
+  39. User Experience (UX)
+  40. pytest
+  41. Hyperparameter Optimization
+  42. NumPy
+  43. Anomaly Detection
+  44. Product Management
+  45. Release Engineering
 - Media link: `https://georgedreemer.com/work/datasafari`
   - Title: `DataSafari: complex data science, one function call`
   - Description: `Open-source Python library on PyPI. Exploration, preparation, statistical testing and ML in a one-line API. Full case study, stack and numbers.`
@@ -98,7 +143,48 @@ Web3 brand studio combining cold on-chain analytics with warm creative storytell
 More: georgedreemer.com/work/cryptopandemic
 ```
 
-- Skills (top first): On-Chain Analytics, Web3, Solana, Blockchain, Sentiment Analysis, Data Analysis, Brand Strategy, Creative Direction, Generative AI, Content Strategy, Community Building, Motion Graphics, Video Editing, Adobe After Effects, Adobe Premiere Pro, Adobe Illustrator, Figma, n8n, ComfyUI, Social Media Marketing
+- Skills (current, in profile order):
+  1. Web3
+  2. On-Chain Analytics
+  3. HTML
+  4. Brand Strategy
+  5. Front-End Development
+  6. Web Design
+  7. n8n
+  8. Start-up Leadership
+  9. Social Media Marketing
+  10. Video Color Grading
+  11. Graphic Design
+  12. After Effects
+  13. Generative AI
+  14. Adobe Illustrator
+  15. Exploratory Data Analysis
+  16. Search Engine Optimization (SEO)
+  17. Creative Direction
+  18. Sentiment Analysis
+  19. JavaScript
+  20. Video Editing
+  21. Audio Mixing
+  22. Solana
+  23. Adobe Photoshop
+  24. Growth Strategies
+  25. Python (Programming Language)
+  26. Entrepreneurship
+  27. Affinity
+  28. Adobe Audition
+  29. DaVinci Resolve
+  30. Cascading Style Sheets (CSS)
+  31. Git
+  32. Community Building
+  33. Content Strategy
+  34. Machine Learning
+  35. Start-ups
+  36. Blockchain
+  37. ComfyUI
+  38. Adobe Premiere Pro
+  39. Data Analysis
+  40. Product Management
+  41. Motion Graphics
 - Media link: `https://georgedreemer.com/work/cryptopandemic`
   - Title: `CryptoPandemic: on-chain analytics meets creative storytelling`
   - Description: `Web3 brand studio on Solana. Holder research, cryptoons and AI content pipelines took $BULLISH from ~$6M to a ~$13M peak.`
@@ -152,7 +238,48 @@ In numbers: 200+ designs released · 12K+ peak followers · 100K+ engagements ·
 More: georgedreemer.com/work/skipschoolmakemoney · awards at georgedreemer.com/#awards
 ```
 
-- Skills added Dec 11: Google Analytics, Mailchimp, Email Marketing, Influencer Marketing (plus the skills tagged on Dec 10)
+- Skills (current, in profile order):
+  1. E-Commerce
+  2. Apparel
+  3. HTML
+  4. MailChimp
+  5. Brand Strategy
+  6. Sales & Marketing
+  7. Shopify
+  8. Front-End Development
+  9. Web Design
+  10. Start-up Leadership
+  11. Social Media Marketing
+  12. Video Color Grading
+  13. Graphic Design
+  14. After Effects
+  15. Google Analytics
+  16. Adobe Illustrator
+  17. Fashion Design
+  18. YouTube Marketing
+  19. Search Engine Optimization (SEO)
+  20. Creative Direction
+  21. Video Editing
+  22. Audio Mixing
+  23. Email Marketing
+  24. Adobe Photoshop
+  25. Streetwear
+  26. Growth Strategies
+  27. Entrepreneurship
+  28. Adobe Audition
+  29. Product Design
+  30. Influencer Marketing
+  31. DaVinci Resolve
+  32. Cascading Style Sheets (CSS)
+  33. Business Growth Strategies
+  34. Community Building
+  35. Content Strategy
+  36. Start-ups
+  37. Instagram Marketing
+  38. Adobe Premiere Pro
+  39. Logistics Management
+  40. Product Management
+  41. Motion Graphics
 - Media link: `https://georgedreemer.com/work/skipschoolmakemoney`
   - Title: `SkipSchoolMakeMoney: underground streetwear, three continents`
   - Description: `20+ collections, 12K+ followers and 1000+ orders, run end-to-end from design to fulfillment. VVM and Grinspoon award winner.`
@@ -174,7 +301,42 @@ Creative studio specialised in photo and video editing, graphic design, personal
 More: georgedreemer.com/work/dreemcorp
 ```
 
-- Skills added Dec 11: DaVinci Resolve, Color Grading, Audio Mixing, Personal Branding, Canva (plus the skills tagged on Dec 10)
+- Skills (current, in profile order):
+  1. Video Editing
+  2. Social Media Marketing
+  3. Personal Branding
+  4. HTML
+  5. Brand Strategy
+  6. Front-End Development
+  7. Web Design
+  8. Start-up Leadership
+  9. Video Color Grading
+  10. Graphic Design
+  11. After Effects
+  12. Google Analytics
+  13. Adobe Illustrator
+  14. YouTube Marketing
+  15. Search Engine Optimization (SEO)
+  16. Creative Direction
+  17. Audio Mixing
+  18. Email Marketing
+  19. Adobe Photoshop
+  20. Growth Strategies
+  21. Entrepreneurship
+  22. Affinity
+  23. Adobe Audition
+  24. Influencer Marketing
+  25. DaVinci Resolve
+  26. Cascading Style Sheets (CSS)
+  27. Canva
+  28. Community Building
+  29. Content Strategy
+  30. Start-ups
+  31. Instagram Marketing
+  32. Adobe Premiere Pro
+  33. Tiktok Marketing
+  34. Product Management
+  35. Motion Graphics
 - Media link: `https://georgedreemer.com/work/dreemcorp`
   - Title: `DREEMCORP: creative studio & venture lab`
   - Description: `Video editing, branding and social strategy for 12+ clients and brands, from Najib Amhali to Frenna. 100+ works, 1M+ views.`
