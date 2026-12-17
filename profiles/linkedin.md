@@ -1,6 +1,6 @@
 # LinkedIn (linkedin.com/in/georgedreemer)
 
-Status: intro, About, all 5 Experience entries and main Education (RUG MSc + Hampshire) applied (Dec 10–11, 2026). Skills at 99/100. Last updated: 2026-12-11.
+Status: intro, About, all 5 Experience entries, main Education and the PreMSc entry applied (Dec 10–17, 2026). Skills at 99/100. Last updated: 2026-12-17.
 
 ## Checklist (~40 min, in order)
 
@@ -186,7 +186,7 @@ More: georgedreemer.com/work/dreemcorp
 
 ## Education
 
-Main education applied Dec 11. Next: PreMSc (second RUG entry), older schools polish, and a skills audit against the site's course lists.
+Main education applied Dec 11; PreMSc entry applied Dec 17 (kept separate from the MSc). Next: older schools polish, and a skills audit against the site's course lists.
 
 ### University of Groningen · Master of Science - MSc
 
@@ -230,6 +230,35 @@ More: georgedreemer.com/education/bachelors
   - Description: `Self-designed degree in marketing, business and entrepreneurship, with graduate coursework at UMass Isenberg.`
 - Skills: already tagged. Optional 0-slot adds: Google Analytics, Mailchimp. Skills audit against the site's course lists is still to do.
 - Full org descriptions and awards go in the dedicated Organizations and Honors & awards sections later.
+
+### University of Groningen · PreMSc (second RUG entry, applied Dec 17)
+
+- Degree, field of study and dates: kept as they were
+- Grade: `8.3 / 10`
+
+```
+Pre-master programme bridging into the MSc Marketing Analytics & Data Science, where I wrote my first serious Python project.
+
+• Pre-MSc thesis: Earnings call sentiment and stock volatility
+• Scored 178 earnings-call transcripts from 10 NASDAQ-listed firms with NLTK's VADER
+• Scraped stock and NASDAQ index prices for the 10 days around each call and tested sentiment with multiple linear regression
+• Volatility rose after 87% of calls; sentiment was not a statistically significant predictor, reported plainly with next factors to test
+
+Code: github.com/ETA444/msc_mads
+More: georgedreemer.com/education/masters
+```
+
+- Media links, in order:
+  1. `https://georgedreemer.com/downloads/academic/georgedreemer-premsc-thesis_paper.pdf`
+     - Title: `Pre-MSc thesis: Earnings call sentiment and stock volatility`
+     - Description: `Full Pre-MSc thesis paper: sentiment of 178 earnings-call transcripts from 10 NASDAQ-listed firms vs. stock volatility, tested with multiple linear regression.`
+  2. `https://github.com/ETA444/msc_mads/blob/main/theses/premsc-thesis.py`
+     - Title: `Pre-MSc thesis code (Python)`
+     - Description: `Python pipeline behind the thesis: transcript cleaning, NLTK VADER sentiment scoring in chunks, and stock price analysis around each call.`
+  3. `https://georgedreemer.com/education/masters`
+     - Title: `Pre-MSc & MSc overview on georgedreemer.com`
+     - Description: `Overview of my Pre-MSc and MSc in Marketing Analytics & Data Science at the University of Groningen, with theses and course details.`
+- Skills (top 5, already on the profile, 0 slots): Python (Programming Language), Sentiment Analysis, Statistical Data Analysis, Data Analysis, Academic Writing
 
 ## Site deep links (georgedreemer.com)
 
