@@ -124,7 +124,7 @@ In numbers: 76+ major updates shipped · ~900 registered users · 7 back-end sys
 More: georgedreemer.com/work/thoughtbubble
 ```
 
-- Skills: Full-Stack Development, PHP, MySQL, JavaScript, HTML, CSS, SQL, Database Design, Back-End Web Development, Front-End Development, AJAX, User Authentication, User Experience (UX), Product Design, Product Management, User Acquisition, Growth Strategies, Data Analysis, Startups, and Presentations or an investor skill instead of Pitching
+- Skills (current, first two chosen deliberately): Web Development, Back-End Web Development, Front-End Development, Data Engineering, User Experience (UX), Web Design, Full-Stack Development, HTML, Cascading Style Sheets (CSS), PHP, SQL, JavaScript, AJAX, MySQL, Database Design, Start-up Leadership, Graphic Design, Adobe Illustrator, Search Engine Optimization (SEO), User Interface Design, Growth Strategies, Entrepreneurship, Software Architecture, Product Design, Business Growth Strategies, Community Building, Start-ups, Feature Engineering, User Authentication, Data Analysis, Product Management, Release Engineering
 - Media link: `https://georgedreemer.com/work/thoughtbubble`
   - Title: `thoughtbubble: a knowledge-first social network, built from scratch`
   - Description: `PHP + MySQL social network hand-coded without a framework. Custom auth, real-time notifications, 900+ users with zero ad spend.`
