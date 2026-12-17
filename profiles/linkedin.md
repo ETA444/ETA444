@@ -1,6 +1,6 @@
 # LinkedIn (linkedin.com/in/georgedreemer)
 
-Status: intro, About, all 5 Experience entries, main Education and the PreMSc entry applied (Dec 10–17, 2026). Skills review applied Dec 17, 2026; Logistics Management and Tiktok Marketing swapped for Market Research and Negotiation. Skills at 100/100. Last updated: 2026-12-17.
+Status: intro, About, all 5 Experience entries, main Education and the PreMSc entry applied (Dec 10–17, 2026). Skills review applied Dec 17, 2026; Logistics Management and Tiktok Marketing swapped for Market Research and Negotiation. Skills at 100/100. Courses added Dec 17, 2026. Last updated: 2026-12-17.
 
 ## Checklist (~40 min, in order)
 
@@ -511,6 +511,61 @@ More: georgedreemer.com/education/masters
 - Thumbnails (1200×627):
   - Thesis PDF: [linkedin-media/premsc-thesis-media.png](linkedin-media/premsc-thesis-media.png) (title page), alternative [linkedin-media/premsc-thesis-figure.png](linkedin-media/premsc-thesis-figure.png) (Figure 1: Conceptual Model)
   - Code: [linkedin-media/premsc-code-media.png](linkedin-media/premsc-code-media.png) (dark editor shot of `premsc-thesis.py`, VADER scoring, lines 178–207)
+
+## Courses (applied Dec 17, 2026)
+
+Added in LinkedIn's Courses section, each linked to its school. Courses use no skill slots, and no skills are tagged on courses (decided Dec 17: low recruiter value).
+
+### Hampshire College (incl. Five College courses at Smith and UMass Isenberg) · 24
+
+- Advertising & Promo Strategy · `MARKETNG-422`
+- Arch & Design · `HACU-0307`
+- Business Law · `SCH-MGMT-783`
+- Career & Professional Development · `SCH-MGMT-200`
+- Evolutionary Computation · `CS-0284`
+- Financial Accounting · `ACC-223`
+- International Marketing · `MARKETNG-437`
+- Internet Business · `SCH-MGMT-597G`
+- Internet Marketing · `MARKETNG-455`
+- Interpersonal Skills · `MANAGMNT-491A`
+- Introduction to Economics · `CSI-0210`
+- Leading Growth in New Ventures · `IA-0370`
+- Marketing Research · `MARKETNG-412`
+- Mastering Oral Communication · `SCH-MGMT-292C`
+- Math to Survive in the World · `NS-0116`
+- Negotiation Theory & Practice · `SCH-MGMT-597L`
+- Persuasion & Negotiation · `IA-0200`
+- Public Speaking · `COMM-260`
+- Reading Freud · `CSI-193T`
+- Skill Building Adobe Illustrator, Photoshop and After Effects · `HACU-0300`
+- Social Entrepreneurship · `IA-0122`
+- Social Psychology · `PSYCH-360`
+- Streetwear & Internet Culture Exploration · `IA-0200`
+- Text Mining & Analytics · `MARKETNG-497T`
+
+Note: `IA-0200` is Hampshire's shared code for advanced independent studies, so Persuasion & Negotiation and Streetwear & Internet Culture Exploration both carry it.
+
+### University of Groningen (PreMSc + MSc) · 17
+
+- Behavioural Decision Making · `EBB104A05`
+- Business Ethics
+- Business Research Methods · `EBS001A10`
+- Companies, Brands, and Consumers · `EBM215A05`
+- Contemporary Theories on Business and Management · `EBB098A05`
+- Data Engineering for MADS
+- Data Science Methods for MADS
+- Digital Marketing Analytics · `EBB105B05`
+- Digital Marketing Intelligence
+- Human Resource Management · `EBB617B05`
+- Market Models
+- Marketing Research · `EBB085A05`
+- Mathematics · `EBS002A05`
+- Organization Theory & Design · `EBS003A05`
+- Retail & Omnichannel Marketing
+- Statistical Learning in Marketing · `EBM214A05`
+- Strategic Management · `EBB649C05`
+
+Note: the 6 MSc courses without a code here (Business Ethics, Data Engineering for MADS, Data Science Methods for MADS, Digital Marketing Intelligence, Market Models, Retail & Omnichannel Marketing) were added Dec 17 from the course names on georgedreemer.com/education/masters. Their codes aren't recorded here.
 
 ## Site deep links (georgedreemer.com)
 
