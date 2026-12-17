@@ -1,6 +1,6 @@
 # LinkedIn (linkedin.com/in/georgedreemer)
 
-Status: intro, About, all 5 Experience entries, main Education and the PreMSc entry applied (Dec 10–17, 2026). Skills review applied Dec 17, 2026; Logistics Management and Tiktok Marketing swapped for Market Research and Negotiation. Skills at 100/100. Courses added Dec 17, 2026. Last updated: 2026-12-17.
+Status: intro, About, all 5 Experience entries, main Education and the PreMSc entry applied (Dec 10–17, 2026). Skills review applied Dec 17, 2026; Logistics Management and Tiktok Marketing swapped for Market Research and Negotiation. Skills at 100/100. Courses added and older schools polished Dec 17, 2026. Last updated: 2026-12-17.
 
 ## Checklist (~40 min, in order)
 
@@ -511,6 +511,32 @@ More: georgedreemer.com/education/masters
 - Thumbnails (1200×627):
   - Thesis PDF: [linkedin-media/premsc-thesis-media.png](linkedin-media/premsc-thesis-media.png) (title page), alternative [linkedin-media/premsc-thesis-figure.png](linkedin-media/premsc-thesis-figure.png) (Figure 1: Conceptual Model)
   - Code: [linkedin-media/premsc-code-media.png](linkedin-media/premsc-code-media.png) (dark editor shot of `premsc-thesis.py`, VADER scoring, lines 178–207)
+
+### Ivan Vazov Language High School · Secondary Education Diploma (polished Dec 17)
+
+- Dates: 2013–2015 (unchanged) · Grade: `5.51 / 6.00` · Activities: `Rotaract "Plovdiv-Puldin", Rotary Youth Leadership Awards (RYLA)` · No skills or media (decided Dec 17)
+
+```
+Language-focused secondary school in Bulgaria with a strong core in Mathematics, Physics and Chemistry.
+
+• National Essay Award winner, Israeli-Bulgarian Institute: essay on the rescue of the Bulgarian Jews during WWII; prize was an official trip to Israel including a meeting with government officials
+• Rotary Youth Leadership Awards (RYLA): earned the RYLArian award, Rotary International's youth leadership distinction
+• Won the RYLA debate competition, judged on argumentation, composure and public speaking
+• Joined Rotaract "Plovdiv-Puldin" as the youngest member in the chapter: organised concerts, fundraisers and a Red Cross blood donation drive
+```
+
+### Aloysius College · VWO, N&T Profiel (polished Dec 17)
+
+- Dates: 2010–2013 (unchanged) · Activities: `Giving Back` · No skills or media (decided Dec 17)
+
+```
+Pre-university (VWO) track, the most academic level of Dutch secondary education, with the Nature & Technology profile in The Hague, focusing on Physics, Advanced Mathematics, Chemistry and Biology.
+
+• Selected for Giving Back, a highly selective mentorship programme pairing a small cohort of students with judges, lawyers and banking executives
+• Attended workshops on debating, networking and leadership led by those mentors
+```
+
+Rule (Dec 17): the Activities field on every education entry lists org names only; details live in the description. Rotaract is an ongoing membership and also gets its own entry in Organizations later.
 
 ## Courses (applied Dec 17, 2026)
 
