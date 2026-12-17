@@ -259,6 +259,9 @@ More: georgedreemer.com/education/masters
      - Title: `Pre-MSc & MSc overview on georgedreemer.com`
      - Description: `Overview of my Pre-MSc and MSc in Marketing Analytics & Data Science at the University of Groningen, with theses and course details.`
 - Skills (top 5, already on the profile, 0 slots): Python (Programming Language), Sentiment Analysis, Statistical Data Analysis, Data Analysis, Academic Writing
+- Thumbnails (1200×627):
+  - Thesis PDF: [linkedin-media/premsc-thesis-media.png](linkedin-media/premsc-thesis-media.png) (title page), alternative [linkedin-media/premsc-thesis-figure.png](linkedin-media/premsc-thesis-figure.png) (Figure 1: Conceptual Model)
+  - Code: [linkedin-media/premsc-code-media.png](linkedin-media/premsc-code-media.png) (dark editor shot of `premsc-thesis.py`, VADER scoring, lines 178–207)
 
 ## Site deep links (georgedreemer.com)
 
