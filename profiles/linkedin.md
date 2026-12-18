@@ -1,6 +1,6 @@
 # LinkedIn (linkedin.com/in/georgedreemer)
 
-Status: intro, About, all 5 Experience entries, main Education and the PreMSc entry applied (Dec 10–17, 2026). Skills review applied Dec 17, 2026; Logistics Management and Tiktok Marketing swapped for Market Research and Negotiation. Skills at 100/100. Courses added and older schools polished Dec 17, 2026. All 5 Projects applied Dec 17–18, 2026. Featured applied Dec 18, 2026 (9 cards, custom thumbnails). Last updated: 2026-12-18.
+Status: intro, About, all 5 Experience entries, main Education and the PreMSc entry applied (Dec 10–17, 2026). Skills review applied Dec 17, 2026; Logistics Management and Tiktok Marketing swapped for Market Research and Negotiation. Skills at 100/100. Courses added and older schools polished Dec 17, 2026. All 5 Projects applied Dec 17–18, 2026. Featured and Contact info applied Dec 18, 2026 (9 cards, custom thumbnails). Last updated: 2026-12-18.
 
 ## Checklist (~40 min, in order)
 
@@ -11,7 +11,7 @@ Status: intro, About, all 5 Experience entries, main Education and the PreMSc en
 5. [x] Projects: add DataSafari, the MSc thesis, the site and dreemdev; remove "Various Projects". Put the matching georgedreemer.com/work/... link in each project's URL field.
 6. Skills: add the 15 below and pin the first 5.
 7. [x] Featured: add the link cards from "Site deep links" below, plus the graduation post.
-8. Contact info: set the website entries from "Site deep links" below.
+8. [x] Contact info: set the website entries from "Site deep links" below.
 9. Certifications and Open to Work: DataCamp Professional and Associate Data Scientist, Google Analytics for Beginners; Open to Work for recruiters only, DS/ML/AI/DE roles, locations: UAE + remote.
 
 ## Headline
@@ -739,11 +739,13 @@ Notes:
 
 ### Contact info (Profile → Contact info → edit)
 
+Applied Dec 18, 2026. LinkedIn no longer allows custom website labels, so websites 2 and 3 use type Other. Phone number removed (it was only visible to your network).
+
 | Field | Value |
 | :-- | :-- |
 | Website 1 (type: Portfolio) | https://georgedreemer.com |
-| Website 2 (type: Other, label "DataSafari docs") | https://datasafari.dev/docs |
-| Website 3 (type: Other, label "GitHub") | https://github.com/ETA444 |
+| Website 2 (type: Other) | https://datasafari.dev/docs |
+| Website 3 (type: Other) | https://github.com/ETA444 |
 | Custom profile URL | linkedin.com/in/georgedreemer |
 
 ### Other places for a link
