@@ -1,6 +1,6 @@
 # LinkedIn (linkedin.com/in/georgedreemer)
 
-Status: intro, About, all 5 Experience entries, main Education and the PreMSc entry applied (Dec 10–17, 2026). Skills review applied Dec 17, 2026; Logistics Management and Tiktok Marketing swapped for Market Research and Negotiation. Skills at 100/100. Courses added and older schools polished Dec 17, 2026. Last updated: 2026-12-17.
+Status: intro, About, all 5 Experience entries, main Education and the PreMSc entry applied (Dec 10–17, 2026). Skills review applied Dec 17, 2026; Logistics Management and Tiktok Marketing swapped for Market Research and Negotiation. Skills at 100/100. Courses added and older schools polished Dec 17, 2026. All 5 Projects applied Dec 17–18, 2026. Featured applied Dec 18, 2026 (9 cards, custom thumbnails). Last updated: 2026-12-18.
 
 ## Checklist (~40 min, in order)
 
@@ -8,9 +8,9 @@ Status: intro, About, all 5 Experience entries, main Education and the PreMSc en
 2. [x] About: replace with the text below (it ends with site pointers).
 3. [x] Experience: add DataSafari and CryptoPandemic; update thoughtbubble, SSMM and DREEMCORP.
 4. [x] Education: Groningen becomes MSc Marketing Analytics & Data Science, grade 8 / 10; refresh Hampshire.
-5. Projects: add DataSafari, the MSc thesis, the site and dreemdev; remove "Various Projects". Put the matching georgedreemer.com/work/... link in each project's URL field.
+5. [x] Projects: add DataSafari, the MSc thesis, the site and dreemdev; remove "Various Projects". Put the matching georgedreemer.com/work/... link in each project's URL field.
 6. Skills: add the 15 below and pin the first 5.
-7. Featured: add the link cards from "Site deep links" below, plus the graduation post.
+7. [x] Featured: add the link cards from "Site deep links" below, plus the graduation post.
 8. Contact info: set the website entries from "Site deep links" below.
 9. Certifications and Open to Work: DataCamp Professional and Associate Data Scientist, Google Analytics for Beginners; Open to Work for recruiters only, DS/ML/AI/DE roles, locations: UAE + remote.
 
@@ -718,21 +718,23 @@ Verified anchors on the live site: #stack, #education, #certifications, #awards,
 
 ### Featured (Profile → Add profile section → Featured → Add a link)
 
-Order matters: LinkedIn shows the first three or so without scrolling. Pick the title and description below when LinkedIn lets you edit them; otherwise it reads the page's own preview tags.
+Applied Dec 18, 2026, in this order. Cards 2 and 4–8 use custom thumbnails made in Affinity (`linkedin-media/linkedin-featured-*.png`), slightly darker than the homepage image so card 1 stands out. Card 3 keeps the DataSafari page's own preview. New cards land on top, so the order was set at the end with the reorder button.
 
-| # | Title | URL | Description |
-| :-: | :-- | :-- | :-- |
-| 1 | georgedreemer.com: portfolio | https://georgedreemer.com | Data science, development and web3 work in one place: ventures, stack, degrees, certifications and awards. |
-| 2 | Work: five ventures, one builder | https://georgedreemer.com/#work | DataSafari, CryptoPandemic, SkipSchoolMakeMoney, DREEMCORP and thoughtbubble, each with a full case study. |
-| 3 | DataSafari: complex data science, one function call | https://georgedreemer.com/work/datasafari | Open-source Python library on PyPI. Exploration, preparation, statistical testing and ML in a one-line API. |
-| 4 | Tech stack | https://georgedreemer.com/#stack | Python, R, SQL, the Python data stack, dev toolchain, web3 and creative tools, grouped. |
-| 5 | Certifications | https://georgedreemer.com/#certifications | DataCamp Professional and Associate Data Scientist, Google Analytics, TOEFL iBT, Cambridge C1 Advanced, CITI Program. |
-| 6 | Awards and recognition | https://georgedreemer.com/#awards | VVM Startup Accelerator Award, Grinspoon Entrepreneurial Spirit award, National Essay Award, RYLA. |
-| 7 | MSc Marketing Analytics & Data Science | https://georgedreemer.com/education/masters | University of Groningen, GPA 8 / 10, thesis on willingness to share health data. |
-| 8 | Graduation post | (the existing post) | Keep the post you already planned. |
+| # | Title | URL | Description | Image |
+| :-: | :-- | :-- | :-- | :-- |
+| 1 | georgedreemer.com: portfolio | https://georgedreemer.com | Data science, development and web3 work in one place: ventures, stack, degrees, certifications and awards. | site preview |
+| 2 | Work: five ventures, one builder | https://georgedreemer.com/#work | DataSafari, CryptoPandemic, SkipSchoolMakeMoney, DREEMCORP and thoughtbubble, each with a full case study. | linkedin-featured-work.png |
+| 3 | DataSafari: complex data science, one function call | https://georgedreemer.com/work/datasafari | Open-source Python library on PyPI. Exploration, preparation, statistical testing and ML in a one-line API. | page preview |
+| 4 | Tech stack | https://georgedreemer.com/#stack | Python, R, SQL, the Python data stack, dev toolchain, web3 and creative tools, grouped. | linkedin-featured-stack.png |
+| 5 | Certifications | https://georgedreemer.com/#certifications | DataCamp Professional and Associate Data Scientist, Google Analytics, TOEFL iBT, Cambridge C1 Advanced, CITI Program. | linkedin-featured-certs.png |
+| 6 | Awards and recognition | https://georgedreemer.com/#awards | VVM Startup Accelerator Award, Grinspoon Entrepreneurial Spirit award, RYLA, Israeli-Bulgarian Institute Award. | linkedin-featured-awards.png |
+| 7 | MSc Marketing Analytics & Data Science | https://georgedreemer.com/education/masters | University of Groningen, GPA 8 / 10, thesis on willingness to share health data. | linkedin-featured-masters.png |
+| 8 | BA Marketing & Business | https://georgedreemer.com/education/bachelors | Hampshire College: a self-designed degree in marketing, business and entrepreneurship, with graduate-level courses at UMass Isenberg. | linkedin-featured-bachelors.png |
+| 9 | Graduation post | (existing post, Add a post) | Shown as the post itself, 33 reactions and 8 comments. | post |
 
 Notes:
-- Cards for #anchor links share the homepage's preview image. The /work/... and /education/... pages have their own, so they look different in the Featured carousel.
+- The graduation post links to https://lnkd.in/e4ksrBP8, which points to the old https://georgedreemer.com/academicwork (a 404). Fixed Dec 18, 2026 with a Cloudflare redirect rule "academicwork to masters": wildcard `https://georgedreemer.com/academicwork*` → `https://georgedreemer.com/education/masters`, 301. Post Inspector re-scraped it and shows the masters preview; the post's own card may stay grey until LinkedIn refreshes it.
+- Cards for #anchor links share the homepage's preview image, which is why they got custom thumbnails.
 - If a card shows a stale title or image, run the URL through https://www.linkedin.com/post-inspector/ to refresh LinkedIn's cache.
 
 ### Contact info (Profile → Contact info → edit)
