@@ -647,12 +647,12 @@ What makes people willing to share their health data beyond its original use? An
 
 ### georgedreemer.com: multilingual portfolio, readable by AI (added Dec 17)
 
-- Dates: set by George on LinkedIn (start month not recorded here)
+- Dates: May 2026 – present (current build; repo's first commit 2026-05-12; the site has been online since 2015)
 - Associated with: none (no venture to sit under; other sites such as datasafari.dev stay under their ventures, and Anabolic Musick stays under DREEMCORP)
 - Skills: HTML, CSS, JavaScript, Search Engine Optimization (SEO)
 
 ```
-Personal portfolio and CV site, hand-built and published in 9 languages: English, Dutch, French, German, Hebrew, Arabic, Bulgarian, Russian and Chinese, including right-to-left layouts for Hebrew and Arabic.
+Personal portfolio and CV site, hand-built and published in 9 languages: English, Dutch, French, German, Hebrew, Arabic, Bulgarian, Russian and Chinese, including right-to-left layouts for Hebrew and Arabic. Online since 2015, rebuilt from scratch in 2026 as an agent-ready, multilingual site.
 
 • Agent-ready: passed Cloudflare's agent readiness checklist
 • Every page has a Markdown twin, plus llms.txt and llms-full.txt so AI assistants and recruiters' tools can read the whole site cleanly
@@ -668,6 +668,49 @@ Personal portfolio and CV site, hand-built and published in 9 languages: English
   2. `https://github.com/ETA444/georgedreemer.com`
      - Title: `georgedreemer.com on GitHub`
      - Description: `Full source of the site: pages, Markdown twins, build and deploy scripts.`
+
+### dreemdev: automated, versioned dev environment for macOS (added Dec 17)
+
+- Dates: Apr 2026 – present (repo's first commit 2026-04-07)
+- Associated with: none
+- Skills: Shell Scripting, Git, Python (Programming Language), R (Programming Language) (George skipped any not in his 100)
+
+```
+Public repo that turns setting up a new Mac for development into one interactive script, with every config versioned in Git.
+
+• Opt-in setup script: Xcode CLT, Homebrew, Python, R, Oh My Zsh + plugins, Git identity, SSH keys and the ~/dev folder structure
+• Versioned dotfiles: .zshrc symlinked from the repo, with aliases to edit, verify and commit it
+• Shared VS Code and Cursor settings, keybindings, snippets and extension scripts
+• Proton Mail Bridge + MCP setup for AI agents, and Sieve mail filters
+• Includes dreemstat, an R package of data-science helpers, plus Python and R playground environments
+```
+
+- Media link: `https://github.com/ETA444/dreemdev`
+  - Title: `dreemdev on GitHub`
+  - Description: `Setup scripts, dotfiles, editor configs and manuals.`
+
+### Pre-MSc Thesis: Earnings Call Sentiment and Stock Volatility (added Dec 17)
+
+- Dates: set by George on LinkedIn (months not recorded here)
+- Associated with: University of Groningen (PreMSc)
+- Skills: Python (Programming Language), Sentiment Analysis if present (Natural Language Processing is not among his 100 skills)
+
+```
+Does the tone of an earnings call move the stock? Scored the sentiment of 178 earnings-call transcripts from 10 NASDAQ-listed firms and tested it against stock volatility around each call.
+
+• Python pipeline: transcript cleaning, NLTK VADER sentiment scoring in chunks, stock price analysis around each call
+• Tested the relationship with multiple linear regression
+```
+
+- Media links (same as the PreMSc education entry):
+  1. `https://georgedreemer.com/downloads/academic/georgedreemer-premsc-thesis_paper.pdf`
+     - Title: `Pre-MSc thesis: Earnings call sentiment and stock volatility`
+     - Description: `Full Pre-MSc thesis paper: sentiment of 178 earnings-call transcripts from 10 NASDAQ-listed firms vs. stock volatility, tested with multiple linear regression.`
+     - Thumbnail: [linkedin-media/premsc-thesis-media.png](linkedin-media/premsc-thesis-media.png)
+  2. `https://github.com/ETA444/msc_mads/blob/main/theses/premsc-thesis.py`
+     - Title: `Pre-MSc thesis code (Python)`
+     - Description: `Python pipeline behind the thesis: transcript cleaning, NLTK VADER sentiment scoring in chunks, and stock price analysis around each call.`
+     - Thumbnail: [linkedin-media/premsc-code-media.png](linkedin-media/premsc-code-media.png)
 
 ## Site deep links (georgedreemer.com)
 
